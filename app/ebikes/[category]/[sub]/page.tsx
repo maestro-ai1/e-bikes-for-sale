@@ -4,7 +4,6 @@ import PageShell from '@/components/PageShell';
 import CatalogPage from '@/components/catalog/CatalogPage';
 import { CATALOG, nodeByPath } from '@/lib/catalog';
 import { metadataFor } from '@/lib/catalog-meta';
-import { parsePage } from '@/lib/pagination';
 
 export const dynamicParams = false;
 
@@ -15,23 +14,21 @@ export function generateStaticParams() {
   });
 }
 
-type Props = { params: Promise<{ category: string; sub: string }>; searchParams: Promise<{ page?: string }> };
+type Props = { params: Promise<{ category: string; sub: string }> };
 
-export async function generateMetadata({ params, searchParams }: Props): Promise<Metadata> {
-  const { page } = await searchParams;
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { category, sub } = await params;
   const node = nodeByPath(`/ebikes/${category}/${sub}`);
-  return node ? metadataFor(node, parsePage(page)) : {};
+  return node ? metadataFor(node, 1) : {};
 }
 
-export default async function EbikeSubcategoryPage({ params, searchParams }: Props) {
-  const { page } = await searchParams;
+export default async function EbikeSubcategoryPage({ params }: Props) {
   const { category, sub } = await params;
   const node = nodeByPath(`/ebikes/${category}/${sub}`);
   if (!node || node.kind !== 'sub') notFound();
   return (
     <PageShell>
-      <CatalogPage node={node} page={parsePage(page)} />
+      <CatalogPage node={node} page={1} />
     </PageShell>
   );
 }

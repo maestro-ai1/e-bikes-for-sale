@@ -110,6 +110,11 @@ function buildJsonLd(n: CatalogNode, listed: Product[], offset = 0, total = list
   };
 }
 
+/** How many products a catalogue page lists (the ebike hub lists every category's bikes). Used to pre-build ?page=N pages. */
+export function ownProductCount(node: CatalogNode): number {
+  return node.id === 'hub' ? EBIKE_CATEGORY_IDS.reduce((t, id) => t + productsFor(nodeById(id)!).length, 0) : productsFor(node).length;
+}
+
 export default function CatalogPage({ node, page = 1 }: { node: CatalogNode; page?: number }) {
   const isEbikeHub = node.id === 'hub';
   const kids = childrenOf(node);
