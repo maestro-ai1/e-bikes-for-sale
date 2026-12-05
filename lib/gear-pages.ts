@@ -1,6 +1,7 @@
 import type { CatalogNode } from "@/lib/catalog";
 import { helmetKind } from "@/lib/helmet-kinds";
 import { isGlove } from "@/lib/glove-kinds";
+import { isBikeRack, isChildSeat } from "@/lib/rack-kinds";
 import type { NodeKeywords } from "@/lib/catalog-keywords";
 
 type GearNode = Omit<CatalogNode, "keywords">;
@@ -43,6 +44,17 @@ export const GEAR_KEYWORDS: Record<string, NodeKeywords> = {
     secondary: ["mountain bike gloves", "childs bike gloves", "winter biking gloves", "road bike gloves", "fox mountain bike gloves"],
     supporting: ["best bike gloves", "padded bike gloves", "kids mountain bike gloves"],
     commerce: ["mens bike gloves"],
+  },
+  "gear-racks": {
+    primary: "towbar bike racks", primaryVolume: 880, primaryKd: 12,
+    secondary: ["bike roof rack", "hitch bike rack", "4 bike rack", "bike car rack", "yakima bike racks"],
+    supporting: ["bike tow ball rack", "bike rack number plate", "bike rack for vehicles"],
+    commerce: ["yakima roof bike rack"],
+  },
+  "gear-child-seats": {
+    primary: "child seat for bike", primaryVolume: 320, primaryKd: 24,
+    secondary: ["childs front bike seat", "rear mounted child bike seat"],
+    supporting: [],
   },
   "gear-accessories": {
     primary: "ebike accessories", primaryVolume: 590, primaryKd: 13,
@@ -318,7 +330,7 @@ export const GEAR_NODES: GearNode[] = [
       {
         heading: "Aero or vented road helmet?",
         body:
-          "An aero helmet has fewer, smaller vents to cut drag and suits racing and time trials. A vented road helmet keeps you cooler on climbs and long rides. Choose by how and where you ride, and check the certification and fit.",
+          "An aero helmet has fewer, smaller vents to cut drag and suits racing and time trials. A vented road helmet keeps you cooler on climbs and long rides. Choose by how and where you ride, and check the certification and fit. Measure around your head just above the eyebrows before you order, set the rear dial until the shell holds steady, and replace any helmet after a crash.",
       },
     ],
     links: [
@@ -385,6 +397,95 @@ export const GEAR_NODES: GearNode[] = [
     matches: (p) => isGlove(p),
   },
   {
+    id: "gear-racks",
+    kind: "landing",
+    path: "/bike-racks",
+    name: "Bike Racks",
+    navLabel: "Bike Racks",
+    title: "Towbar Bike Racks Australia | Hitch and Roof Racks",
+    description:
+      "Shop towbar bike racks in Australia: tow ball, hitch and roof bike racks from Yakima, Thule, Buzzrack and Ezigrip for 1 to 4 bikes. Fast dispatch.",
+    h1: "Towbar Bike Racks: Tow Ball, Hitch and Roof Racks",
+    intro: [
+      "Towbar bike racks let you carry bikes behind the car to the trail, the beach path or your holiday spot. The right one depends on your car's towbar, the number of bikes and how much each bike weighs.",
+      "Our range covers tow ball, hitch mount and roof racks from Yakima, Thule, Buzzrack and Ezigrip for one to four bikes, plus a Yakima rear light and number plate holder.",
+    ],
+    bridge: {
+      heading: "Tow ball, hitch or roof rack?",
+      body:
+        "A bike tow ball rack clamps to the tow ball. A hitch bike rack slides into a square hitch receiver. A bike roof rack carries the bike on roof bars and leaves the rear of the car clear. Check which fitting your vehicle has before you order any bike car rack.",
+    },
+    guides: [
+      {
+        heading: "Carrying e-bikes on a car rack",
+        body:
+          "E-bikes are much heavier than ordinary bikes. Before you buy, check the maker's weight limit per bike, the total rack limit and your towbar's rated download. Remove the battery before loading and carry it inside the car.",
+      },
+      {
+        heading: "Number plates and lights",
+        body:
+          "If a loaded rack hides your number plate or tail lights, you will usually need a bike rack number plate holder with an extra plate and lights. Rules differ by state, so check with your road authority.",
+      },
+    ],
+    links: [
+      { label: "E-bike accessories", href: "/e-bike-accessories" },
+      { label: "Child bike seats", href: "/child-bike-seats" },
+      { label: "Electric mountain bikes", href: "/ebikes/electric-mountain-bike" },
+    ],
+    productsHeading: "Bike racks in stock now",
+    enquiry: "Not sure a rack suits your car or e-bike? Tell us your vehicle, towbar type and bike weight.",
+    faqs: [
+      { q: "Which bike rack suits my car?", a: "Start with the fitting: a tow ball, a square hitch receiver or roof bars. Then check how many bikes you carry and the maker's fitment notes. A bike rack for vehicles without a towbar usually means a roof rack." },
+      { q: "Can I carry an e-bike on a towbar rack?", a: "Only if the rack's weight limit per bike and your towbar's rated download cover it. Check both figures, and remove the battery before you load the bike." },
+      { q: "How many bikes can I carry?", a: "Our racks are made for one to four bikes, depending on the model. For a family, the Buzzrack H4 is a 4 bike rack with a hitch mount." },
+      { q: "Do I need a second number plate with a bike rack?", a: "If the loaded rack hides your plate or lights, usually yes. Rules differ by state, so check with your road authority." },
+      { q: "Do you sell Yakima racks?", a: "Yes. Our Yakima bike racks include platform and roof models, alongside Thule, Buzzrack and Ezigrip." },
+    ],
+    matches: (p) => isBikeRack(p),
+  },
+  {
+    id: "gear-child-seats",
+    kind: "landing",
+    path: "/child-bike-seats",
+    name: "Child Bike Seats",
+    navLabel: "Child Bike Seats",
+    title: "Child Seat for Bike Australia | Front and Rear Seats",
+    description:
+      "Shop a child seat for bike rides in Australia: the Kids Ride Shotgun front seat and handlebar combo and the Hamax Kiss rear baby seat. Check fit first.",
+    h1: "Child Seat for Bike Rides: Front and Rear Options",
+    intro: [
+      "A child seat for bike rides lets a young passenger come along before they can ride on their own. Where the seat mounts changes how the bike handles and which frames it fits.",
+      "We stock two seats: the Kids Ride Shotgun 2.0 seat and handlebar combo, which sits in front of the rider, and the Hamax Kiss baby seat with bow bracket, which sits behind.",
+    ],
+    bridge: {
+      heading: "Front or rear child bike seat?",
+      body:
+        "A childs front bike seat keeps the passenger between your arms where you can see them, and suits shorter, active rides. A rear mounted child bike seat sits behind the saddle. Follow the maker's age and weight limits for either style, and confirm the seat fits your frame before you ride.",
+    },
+    guides: [
+      {
+        heading: "Fitting a child seat to an e-bike",
+        body:
+          "Frame shape, battery position and rear rack design can all stop a seat from fitting. Check the maker's fitment notes against your bike, confirm the bike maker allows a child seat and add the child's weight to the rider's when you check the bike's load limit.",
+      },
+    ],
+    links: [
+      { label: "Kids bike helmets", href: "/kids-bike-helmets" },
+      { label: "Kids electric bikes", href: "/ebikes/kids-electric-bikes" },
+      { label: "Electric cargo bikes", href: "/ebikes/electric-cargo-bikes" },
+    ],
+    productsHeading: "Child bike seats in stock now",
+    enquiry: "Unsure whether a seat fits your bike? Send us your bike model and we will help you check.",
+    faqs: [
+      { q: "Can I put a child seat on an e-bike?", a: "Sometimes. It depends on the frame, battery position and the bike maker's rules. Check both the seat and bike makers' fitment notes first." },
+      { q: "What age can a child ride in a bike seat?", a: "Follow the seat maker's age and weight limits, and ask your doctor if you are unsure whether your child is ready." },
+      { q: "Does my child need a helmet in a bike seat?", a: "Yes. Passengers must wear an approved helmet that fits. See our kids bike helmets." },
+      { q: "Which seat is better for trail riding?", a: "The Kids Ride Shotgun is a front seat made for active rides together. Check it suits your frame before you buy." },
+      { q: "How do I check the weight limit?", a: "Read the seat maker's maximum child weight and the bike's total load limit, then stay under both." },
+    ],
+    matches: (p) => isChildSeat(p),
+  },
+  {
     id: "gear-accessories",
     kind: "landing",
     path: "/e-bike-accessories",
@@ -418,6 +519,8 @@ export const GEAR_NODES: GearNode[] = [
     links: [
       { label: "E-bike helmets", href: "/e-bike-helmets" },
       { label: "Bike gloves", href: "/bike-gloves" },
+      { label: "Bike racks", href: "/bike-racks" },
+      { label: "Child bike seats", href: "/child-bike-seats" },
       { label: "E-bike batteries", href: "/electric-bike-batteries" },
       { label: "E-bike parts", href: "/e-bike-parts" },
     ],
@@ -428,7 +531,7 @@ export const GEAR_NODES: GearNode[] = [
       { q: "Do I need a special lock for an e-bike?", a: "A hardened U-lock or folding lock is recommended. Cable locks alone are easy to cut." },
       { q: "Where should I store an e-bike battery?", a: "Store it indoors at room temperature and take it off the bike when parked in public if it is removable." },
     ],
-    matches: (p) => p.category === "accessories" && !isGlove(p),
+    matches: (p) => p.category === "accessories" && !isGlove(p) && !isBikeRack(p) && !isChildSeat(p),
   },
   {
     id: "gear-parts",
@@ -473,6 +576,6 @@ export const GEAR_NODES: GearNode[] = [
       { q: "Can I replace an e-bike controller myself?", a: "It must match your motor and battery voltage. Have it fitted by a qualified mechanic if you are unsure." },
       { q: "What tyres suit an e-bike?", a: "Puncture-resistant tyres rated for e-bike weight and speed give better life and safety." },
     ],
-    matches: (p) => p.category === "parts",
+    matches: (p) => p.category === "parts" && !isBikeRack(p) && !isChildSeat(p),
   },
 ];

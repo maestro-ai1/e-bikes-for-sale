@@ -173,7 +173,7 @@ export default function CatalogPage({ node, page = 1 }: { node: CatalogNode; pag
             </div>
             {startingPrice !== null && (
               <p className="mt-5 text-sm font-bold text-emerald-100">
-                {listed.length} {listed.length === 1 ? 'model' : 'models'} · from {money(startingPrice)} · 250W · EN 15194
+                {listed.length} {listed.length === 1 ? 'model' : 'models'} · from {money(startingPrice)}{listed.every((p) => ['emtb', 'folding', 'cruiser', 'fat-tyre', 'cargo', 'road', 'commuter'].includes(p.category)) ? ' · 250W · EN 15194' : ''}
               </p>
             )}
           </div>

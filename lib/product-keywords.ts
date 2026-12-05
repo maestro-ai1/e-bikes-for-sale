@@ -9,8 +9,29 @@ import type { Product } from '@/lib/types';
 import { isKidsPush, isScooterPart, isStunt } from '@/lib/scooter-kinds';
 import { helmetKeywordFits, helmetKind } from '@/lib/helmet-kinds';
 import { gloveKeywordFits, gloveKind, isGlove } from '@/lib/glove-kinds';
+import { isBikeRack, isChildSeat, rackKeywordFits } from '@/lib/rack-kinds';
 
 export const TYPE_KEYWORDS: Record<string, string[]> = {
+  'bike-rack': [
+    "towbar bike racks", // 880 / KD 12
+    "bike roof rack", // 880 / KD 12
+    "hitch bike rack", // 720 / KD 13
+    "yakima bike racks", // 720 / KD 19
+    "4 bike rack", // 590 / KD 10
+    "bike car rack", // 590 / KD 12
+    // 590 / KD 13
+    "bike rack number plate", // 480 / KD 28
+    "yakima roof bike rack", // 480 / KD 17
+    "bike tow ball rack", // 390 / KD 3
+    "bike rack for vehicles", // 390 / KD 15
+  ],
+  'child-seat': [
+    "child seat for bike", // 320 / KD 24
+    "childs front bike seat", // 390 / KD 12
+    "rear mounted child bike seat", // 70 / KD 2
+    "front mounted child bike seat", // 210 / KD 10
+    "childs rear bike seat", // 50 / KD 4
+  ],
   'glove': [
     "bike gloves", // 1300 / KD 13
     "best bike gloves", // 90 / KD 10
@@ -156,6 +177,8 @@ export function productTypeKey(p: Product): string | null {
     if (isScooterPart(p)) return /trike|skates|lock/i.test(n) ? null : 'scooter-parts';
     return 'scooter-adult';
   }
+  if (isBikeRack(p)) return 'bike-rack';
+  if (isChildSeat(p)) return 'child-seat';
   if (isGlove(p)) {
     const g = gloveKind(p);
     return g.kids ? 'glove-kids' : g.winter ? 'glove-winter' : g.road ? 'glove-road' : g.mtb ? 'glove-mtb' : 'glove';
@@ -178,5 +201,6 @@ export const typeKeywordsFor = (p: Product): string[] => {
   const n = p.name.toLowerCase();
   if (p.category === 'helmets') return pool.filter((kw) => helmetKeywordFits(p, kw));
   if (isGlove(p)) return pool.filter((kw) => gloveKeywordFits(p, kw));
+  if (isBikeRack(p) || isChildSeat(p)) return pool.filter((kw) => rackKeywordFits(p, kw));
   return pool.filter((kw) => (/3 wheel/.test(kw) ? /3[- ]wheel|tyke|primo|go up/.test(n) : /2 wheel/.test(kw) ? /2[- ]wheel|flow|duo/.test(n) : /with seat/.test(kw) ? /seat/.test(n) : true));
 };

@@ -37,6 +37,8 @@ export const CATALOG_IMAGES: Record<string, CatalogImage> = {
   'helmets-mtb': img('helmets-mountain-bike.webp', 'Giro Fixture mountain bike helmet'),
   'helmets-road': img('helmets-road-bike.webp', 'Giro Agilis road bike helmet'),
   'kids-helmets': img('kids-bike-helmets.webp', 'Kids bike helmet in blue'),
+  'gear-racks': img('bike-racks.webp', 'Yakima FoldClick tow ball bike rack for two bikes'),
+  'gear-child-seats': img('child-bike-seats.webp', 'Hamax Kiss child bike seat with bow bracket'),
   'gear-gloves': img('bike-gloves.webp', 'Fox Defend full finger bike gloves in black'),
   'gear-accessories': img('e-bike-accessories.webp', 'E-bike accessories: handlebar phone holder'),
   'gear-parts': img('e-bike-parts.webp', 'E-bike parts: replacement mudguard'),

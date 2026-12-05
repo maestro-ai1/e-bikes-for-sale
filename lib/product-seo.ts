@@ -9,6 +9,7 @@ import { MODEL_KEYWORDS } from '@/lib/model-keywords';
 import { isKidsPush, isPushScooter, isScooterPart, isStunt } from '@/lib/scooter-kinds';
 import { helmetKeywordFits, helmetKind } from '@/lib/helmet-kinds';
 import { gloveKeywordFits, isGlove } from '@/lib/glove-kinds';
+import { isBikeRack, isChildSeat, isFrontSeat, rackKeywordFits, rackKind } from '@/lib/rack-kinds';
 
 /**
  * Product SEO rules (seo-strategy/keyword-map.md is the source of truth, never invent keywords):
@@ -50,9 +51,11 @@ export function nodeIdForProduct(p: Product): string {
       return 'gear-helmets';
     }
     case 'accessories':
-      return isGlove(p) ? 'gear-gloves' : 'gear-accessories';
     case 'parts':
-      return 'gear-parts';
+      if (isBikeRack(p)) return 'gear-racks';
+      if (isChildSeat(p)) return 'gear-child-seats';
+      if (p.category === 'parts') return 'gear-parts';
+      return isGlove(p) ? 'gear-gloves' : 'gear-accessories';
     case 'cruiser': return 'cruiser';
     case 'fat-tyre': return 'fat-tyre';
     case 'folding': return 'folding';
@@ -75,6 +78,7 @@ export function keywordsForProduct(p: Product): NodeKeywords | undefined {
 function fitsProduct(p: Product, kw: string): boolean {
   if (p.category === 'helmets') return helmetKeywordFits(p, kw);
   if (isGlove(p)) return gloveKeywordFits(p, kw);
+  if (isBikeRack(p) || isChildSeat(p)) return rackKeywordFits(p, kw);
   if (p.category !== 'accessories' && p.category !== 'parts') return true;
   const name = `${p.name} ${p.subcategory || ''}`.toLowerCase();
   const k = kw.toLowerCase();
@@ -158,6 +162,8 @@ export function tagsForProduct(p: Product): string[] {
   // helmets of a small type (for example brand-limited mountain bike helmets) also carry the general helmet keywords
   if (p.category === 'helmets') all = [...all, ...(TYPE_KEYWORDS['helmet'] || [])];
   if (isGlove(p)) all = [...all, ...(TYPE_KEYWORDS['glove'] || [])];
+  if (isBikeRack(p)) all = [...all, ...(TYPE_KEYWORDS['bike-rack'] || [])];
+  if (isChildSeat(p)) all = [...all, ...(TYPE_KEYWORDS['child-seat'] || [])];
   if (BIKE_CATS.includes(p.category)) {
     const brandKws = brandKeywordsFor(p);
     const modelKws = MODEL_KEYWORDS[p.slug] || [];
@@ -252,6 +258,28 @@ export function buildFaqs(p: Product): FaqItem[] {
       { question: `Why wear gloves on an e-bike?`, answer: `Gloves pad your palms against vibration, protect them in a fall and keep your grip in the wet or cold.${clause(2, (k) => `That is why many riders search for "${k}".`)}` },
       { question: `How much is the ${p.name} and can I buy it online?`, answer: `The ${p.name} is ${price}. ${delivery}${clause(3, (k) => `Searching for "${k}"? Add it to cart or ask us about sizing.`)}` },
       { question: `How do I care for cycling gloves?`, answer: `Follow the care label: most can be washed on a gentle cycle and air dried away from direct heat.${clause(4, (k) => `This is worth checking before you buy for "${k}".`)}` },
+    ];
+  }
+
+  if (isBikeRack(p)) {
+    const r = rackKind(p);
+    const mount = r.plate ? 'a rear light and number plate holder for use with a bike rack' : r.roof ? 'a roof mounted bike rack' : r.towball ? 'a tow ball mounted bike rack' : 'a hitch mounted bike rack';
+    return [
+      { question: q1, answer: `${desc} It is ${mount}. Check the maker's fitment notes for your vehicle before you order.` },
+      { question: `Will the ${p.name} fit my car?`, answer: `Check your fitting first (tow ball, square hitch receiver or roof bars) and compare it with the maker's fitment notes.${clause(1, (k) => `Do this for any "${k}" you compare.`)}` },
+      { question: `Can I use the ${p.name} with an e-bike?`, answer: `E-bikes are heavy, so check the maker's weight limit and your vehicle's limits before loading one, and carry the battery inside the car.${clause(2, (k) => `That matters when you search for "${k}".`)}` },
+      { question: `How much is the ${p.name} and can I buy it online?`, answer: `The ${p.name} is ${price}. ${delivery}${clause(3, (k) => `Searching for "${k}"? Add it to cart or ask us about fit.`)}` },
+      { question: `What about number plates and lights?`, answer: `If a loaded rack hides your plate or lights you will usually need extra ones, and rules differ by state.${clause(4, (k) => `Check this before you buy for "${k}".`)}` },
+    ];
+  }
+
+  if (isChildSeat(p)) {
+    return [
+      { question: q1, answer: `${desc} It is a ${isFrontSeat(p) ? 'front mounted' : 'rear'} child seat for riding with a young passenger. Follow the maker's age and weight limits.` },
+      { question: `Will the ${p.name} fit my bike or e-bike?`, answer: `Frame shape, battery position and racks can affect fit, so check the maker's fitment notes and your bike maker's rules.${clause(1, (k) => `Do this for any "${k}" you compare.`)}` },
+      { question: `Does my child need a helmet in the ${p.name}?`, answer: `Yes. A passenger must wear an approved helmet that fits.${clause(2, (k) => `Add one when you shop for "${k}".`)}` },
+      { question: `How much is the ${p.name} and can I buy it online?`, answer: `The ${p.name} is ${price}. ${delivery}${clause(3, (k) => `Searching for "${k}"? Add it to cart or ask us about fit.`)}` },
+      { question: `What should I check before the first ride?`, answer: `Check the mounting is tight, the harness or foot supports are adjusted and the total load is within the bike's limit.${clause(4, (k) => `These checks apply to every "${k}".`)}` },
     ];
   }
 

@@ -32,6 +32,8 @@ export const NODE_PATHS: Record<string, string> = {
   'helmets-mtb': '/e-bike-helmets/mountain-bike-helmets',
   'helmets-road': '/e-bike-helmets/road-bike-helmets',
   'gear-gloves': '/bike-gloves',
+  'gear-racks': '/bike-racks',
+  'gear-child-seats': '/child-bike-seats',
   'gear-accessories': '/e-bike-accessories',
   'gear-parts': '/e-bike-parts',
   'brand-segway': '/scooters',

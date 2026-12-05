@@ -408,6 +408,7 @@ export const EXTRA_SUPPORTING: Record<string, string[]> = {
     "teenage electric bikes", // 70 / KD 6 (Commercial)
     "e bike with kids seat", // 70 / KD 5 (Commercial)
     "bike teens", // 70 / KD 18 (Commercial)
+    "best kids electric bike", // 50 / KD 19 (C, refreshed 2026-12-05)
   ],
   'commuter': [
     "hybrid e bikes", // 140 / KD 17 (Commercial)
