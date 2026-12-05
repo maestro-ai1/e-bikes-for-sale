@@ -58,7 +58,7 @@ export function llmsTxt(): string {
     '',
     `> ${TAGLINE}. Australian online store with ${PRODUCTS.length} products, prices in AUD, delivery Australia-wide. Pedal-assist e-bikes follow the Australian EN 15194 rules (250 W, assistance cuts out at 25 km/h).`,
     '',
-    `Operated by ${BUSINESS_INFO.legalName} . Contact: ${BUSINESS_INFO.email}, ${BUSINESS_INFO.phone}. Minimum order ${money(BUSINESS_INFO.minOrder)}; free delivery over ${money(BUSINESS_INFO.freeDeliveryThreshold)}. Payment by PayID, bank transfer (Osko/EFT) or crypto (10% discount).`,
+    `Operated by ${BUSINESS_INFO.legalName} . Contact: ${BUSINESS_INFO.email}, ${BUSINESS_INFO.phone}. No minimum order; free delivery over ${money(BUSINESS_INFO.freeDeliveryThreshold)}. Payment by PayID, bank transfer (Osko/EFT) or crypto (10% discount).`,
     '',
     '## Shop',
     ...CATEGORY_LINKS.map((c) => `- [${c.label}](${SITE}${c.path}): ${c.blurb}`),
@@ -155,7 +155,7 @@ export const AGENT_SKILLS: AgentSkill[] = [
     name: 'enquire-or-order',
     type: 'support',
     description: 'Contact the store or start an order. A person completes the purchase and payment.',
-    body: `---\nname: enquire-or-order\ndescription: Ask the store a question or start an order\n---\n\n# Enquire or order\n\n- Contact form: ${SITE}/contact\n- Email: ${BUSINESS_INFO.email}\n- Orders are completed by the customer in the cart; agents can prepare a cart link but must not submit payment details.\n- Minimum order ${money(BUSINESS_INFO.minOrder)}; free delivery over ${money(BUSINESS_INFO.freeDeliveryThreshold)}.\n`,
+    body: `---\nname: enquire-or-order\ndescription: Ask the store a question or start an order\n---\n\n# Enquire or order\n\n- Contact form: ${SITE}/contact\n- Email: ${BUSINESS_INFO.email}\n- Orders are completed by the customer in the cart; agents can prepare a cart link but must not submit payment details.\n- No minimum order; free delivery over ${money(BUSINESS_INFO.freeDeliveryThreshold)}.\n`,
   },
 ];
 

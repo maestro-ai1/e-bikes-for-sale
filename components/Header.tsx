@@ -32,7 +32,7 @@ const ANNOUNCEMENT_SLIDES = [
   {
     id: 1,
     icon: ShoppingBag,
-    text: `Minimum Order: $${BUSINESS_INFO.minOrder} (AUD)`,
+    text: 'No Minimum Order: Buy Any Item Online',
     sub: 'Professional freight insured packaging on all deliveries',
   },
   {

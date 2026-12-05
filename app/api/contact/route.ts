@@ -61,7 +61,6 @@ export async function POST(request: Request) {
     }));
     const priced = priceOrder(items, method.id);
     if (!priced.ok) return fail(priced.error);
-    if (priced.subtotal < BUSINESS_INFO.minOrder) return fail('below-minimum-order');
 
     // idempotent: a retry with the same number returns the existing order and does NOT email again
     const existing = isStoreConfigured() ? await getOrder(orderNumber).catch(() => null) : null;

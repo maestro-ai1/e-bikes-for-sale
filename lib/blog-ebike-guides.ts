@@ -159,7 +159,7 @@ export const EBIKE_GUIDE_POSTS: BlogPost[] = [
       },
       {
         "q": "Is there a minimum order or delivery fee?",
-        "a": "The cost depends mainly on motor type, battery size and component quality. A mid-drive motor and a large battery add the most, followed by hydraulic brakes and suspension. Local warranty and support also affect price."
+        "a": "There is no minimum order. Metropolitan delivery is free on orders of $500 or more, and smaller orders pay a $75 flat delivery fee."
       },
       {
         "q": "What are the running costs of an e-bike?",
@@ -171,7 +171,7 @@ export const EBIKE_GUIDE_POSTS: BlogPost[] = [
       },
       {
         "q": "Is a more expensive motor worth it?",
-        "a": "There is no registration or licence for a bike that meets the EN 15194 standard. Insurance is optional but worth considering for higher-priced bikes, and a helmet is compulsory in every state."
+        "a": "It depends on how you ride. A stronger mid-drive motor adds to the price and helps most on hills, heavy loads and trails, while a rear hub motor suits flatter commutes."
       }
     ],
     "productSlug": "merida-efloat-city-400-eq-electric-hybrid-bike-pearl-white-gunmetal-grey",

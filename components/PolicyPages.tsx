@@ -6,7 +6,7 @@ import { ShieldCheck, Truck, RotateCcw, Coins, Lock, Scale } from 'lucide-react'
 // returns, packaging and terms text. The menu at the top jumps to each section with plain anchor links.
 const SECTIONS = [
   { id: 'delivery', label: '1. Delivery Information & Areas' },
-  { id: 'minimum', label: '2. Minimum Order & Fees' },
+  { id: 'minimum', label: '2. Delivery Fees' },
   { id: 'packaging', label: '3. Packaging Information' },
   { id: 'returns', label: '4. Returns & Refunds' },
   { id: 'crypto', label: '5. Crypto 10% Discount Terms' },
@@ -72,13 +72,13 @@ export default function PolicyPages({ asSection = false }: { asSection?: boolean
           <section id="minimum" className="space-y-4 scroll-mt-24">
             <h2 className="text-2xl font-black text-gray-900 flex items-center gap-2">
               <Coins className="w-6 h-6 text-[#2E6B4D]" />
-              2. Minimum Order & Free-Delivery Threshold
+              2. Delivery Fees & Free-Delivery Threshold
             </h2>
             <p>
               To maintain comprehensive freight insurance, technician pre-dispatch quality audits, and protective double-box packaging, our store enforces the following policy:
             </p>
             <div className="bg-white p-4 rounded-2xl border border-gray-200 space-y-2 text-xs">
-              <p><strong>Minimum Order Amount:</strong> ${BUSINESS_INFO.minOrder} AUD</p>
+              <p><strong>Minimum Order Amount:</strong> None. You can order any item on its own.</p>
               <p><strong>Free Delivery Threshold:</strong> Orders of ${BUSINESS_INFO.freeDeliveryThreshold} AUD or more receive 100% Free Standard Metropolitan Delivery across Australian capital cities.</p>
               <p><strong>Orders Under Threshold:</strong> Flat-rate heavy-freight fee of $75 AUD for regional or sub-threshold orders.</p>
             </div>

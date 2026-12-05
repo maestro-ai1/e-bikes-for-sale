@@ -8,7 +8,6 @@ export const BUSINESS_INFO = {
   whatsapp: '+61420128746',
   email: 'sales@ebikesforsale.com.au',
   address: 'Level 4, 100 Creek Street, Brisbane QLD 4000 (Dispatch Hubs: Sydney NSW, Melbourne VIC, Perth WA)',
-  minOrder: 350,
   freeDeliveryThreshold: 500,
   cryptoDiscountPercentage: 10,
   operatingHours: 'Mon - Fri: 8:00am - 6:00pm AEST | Sat: 9:00am - 4:00pm AEST',

@@ -25,7 +25,7 @@ export default function HomepageFaq() {
             Frequently Asked Questions
           </h2>
           <p className="text-sm text-gray-600 mt-2">
-            Clear, transparent answers on online ordering, Australian road rules, minimum orders, and dispatch.
+            Clear, transparent answers on online ordering, Australian road rules, delivery fees, and dispatch.
           </p>
         </div>
 

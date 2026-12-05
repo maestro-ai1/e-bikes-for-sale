@@ -16,7 +16,6 @@ const field = 'w-full rounded-xl border border-gray-300 bg-white px-3 py-2.5 tex
 const label = 'mb-1 block text-xs font-bold text-gray-700';
 
 const ERROR_TEXT: Record<string, string> = {
-  'below-minimum-order': `The minimum order is $${BUSINESS_INFO.minOrder} AUD.`,
   'invalid-email': 'Please check your email address.',
   'invalid-phone': 'Please check your phone number.',
   'invalid-address': 'Please check your street address and 4-digit postcode.',
@@ -39,7 +38,6 @@ export default function CheckoutView() {
   const orderRef = useRef<string | null>(null);
   const router = useRouter();
 
-  const belowMin = cartSubtotal > 0 && cartSubtotal < BUSINESS_INFO.minOrder;
   const toFree = Math.max(0, BUSINESS_INFO.freeDeliveryThreshold - cartSubtotal);
   const unit = (i: (typeof cart)[number]) => i.product.price + (i.product.sizeVariants?.find((v) => v.label === i.selectedSize)?.priceDelta || 0) + i.selectedAddOns.reduce((a, x) => a + x.price, 0);
   const set = (k: keyof typeof form) => (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) => setForm({ ...form, [k]: e.target.value });
@@ -47,7 +45,7 @@ export default function CheckoutView() {
   const choose = (m: 'payid' | 'osko' | 'crypto') => { setPayment(m); setIsCryptoPayment(m === 'crypto'); };
 
   const submit = async (channel: 'email' | 'whatsapp') => {
-    if (submitting || belowMin || !cart.length) return;
+    if (submitting || !cart.length) return;
     setError('');
     if (!orderRef.current) orderRef.current = makeOrderNumber();
     const orderNumber = orderRef.current;
@@ -223,14 +221,14 @@ export default function CheckoutView() {
           <div className="grid gap-2 sm:grid-cols-2">
             <button
               type="submit"
-              disabled={!!submitting || belowMin}
+              disabled={!!submitting}
               className="min-h-12 rounded-xl bg-[#1E4733] px-4 text-sm font-black uppercase tracking-wide text-white hover:bg-[#2E6B4D] disabled:cursor-not-allowed disabled:opacity-60"
             >
               {submitting === 'email' ? 'Placing your order…' : payment === 'crypto' ? `Continue to crypto payment · $${cartTotal.toLocaleString()} AUD` : `Place order · $${cartTotal.toLocaleString()} AUD`}
             </button>
             <button
               type="button"
-              disabled={!!submitting || belowMin}
+              disabled={!!submitting}
               onClick={(e) => {
                 const f = (e.currentTarget as HTMLButtonElement).closest('form');
                 if (f && !f.reportValidity()) return;
@@ -301,13 +299,7 @@ export default function CheckoutView() {
             <div className="flex justify-between border-t border-gray-200 pt-2 text-base font-black"><dt>Total (AUD)</dt><dd>${cartTotal.toLocaleString()}</dd></div>
           </dl>
 
-          {belowMin && (
-            <p role="status" className="mt-3 flex items-start gap-2 rounded-lg bg-amber-100 p-2.5 text-xs font-semibold text-amber-900">
-              <AlertCircle className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
-              Minimum order is ${BUSINESS_INFO.minOrder}. Add ${(BUSINESS_INFO.minOrder - cartSubtotal).toLocaleString()} more to place it.
-            </p>
-          )}
-          {!belowMin && toFree > 0 && (
+          {cartSubtotal > 0 && toFree > 0 && (
             <p className="mt-3 flex items-center gap-2 text-xs font-semibold text-emerald-900"><Truck className="h-4 w-4" aria-hidden="true" />Add ${toFree.toLocaleString()} for free metro delivery.</p>
           )}
           <p className="mt-3 flex items-center gap-2 text-xs text-gray-600"><ShieldCheck className="h-4 w-4 text-[#2E6B4D]" aria-hidden="true" />Prices in AUD. Dispatch {currentLocation.deliveryDays}.</p>

@@ -310,7 +310,7 @@ export const HOMEPAGE_FAQS: FAQItem[] = [
   },
   {
     question: 'Is there a minimum order amount?',
-    answer: 'Yes, our online order minimum is $350 (AUD). This ensures every shipment meets our professional packaging, freight insurance, and courier safety handling standards.'
+    answer: 'No. You can order any item on its own. Metropolitan delivery is free on orders of $500 (AUD) or more, and smaller orders pay a $75 flat delivery fee.'
   },
   {
     question: 'Which areas do you deliver to?',
