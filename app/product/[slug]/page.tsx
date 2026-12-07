@@ -97,7 +97,7 @@ export default async function ProductSlugPage({ params }: Props) {
         ? 'https://schema.org/InStock'
         : 'https://schema.org/OutOfStock',
       url: `https://ebikesforsale.com.au/product/${product.slug}`,
-      shippingDetails: offerShippingDetails(product.price),
+      shippingDetails: offerShippingDetails(product),
       hasMerchantReturnPolicy: OFFER_RETURN_POLICY,
       seller: {
         '@type': 'Organization',

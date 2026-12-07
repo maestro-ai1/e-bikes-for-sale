@@ -10,6 +10,7 @@ import { BUSINESS_INFO, COMMON_ADDONS, PRODUCTS } from '@/lib/data';
 import { makeOrderNumber } from '@/lib/order';
 import { waOrderLink } from '@/lib/whatsapp';
 import { REPLY } from '@/lib/reply-config';
+import { shippingQuote } from '@/lib/shipping';
 
 const STATES = ['NSW', 'VIC', 'QLD', 'WA', 'SA', 'TAS', 'ACT', 'NT'];
 const field = 'w-full rounded-xl border border-gray-300 bg-white px-3 py-2.5 text-sm text-gray-900 focus:border-[#2E6B4D] focus:outline-none focus:ring-1 focus:ring-[#2E6B4D]';
@@ -38,7 +39,7 @@ export default function CheckoutView() {
   const orderRef = useRef<string | null>(null);
   const router = useRouter();
 
-  const toFree = Math.max(0, BUSINESS_INFO.freeDeliveryThreshold - cartSubtotal);
+  const toFree = Math.max(0, shippingQuote(cart.map((i) => i.product), cartSubtotal).freeFrom - cartSubtotal);
   const unit = (i: (typeof cart)[number]) => i.product.price + (i.product.sizeVariants?.find((v) => v.label === i.selectedSize)?.priceDelta || 0) + i.selectedAddOns.reduce((a, x) => a + x.price, 0);
   const set = (k: keyof typeof form) => (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) => setForm({ ...form, [k]: e.target.value });
 

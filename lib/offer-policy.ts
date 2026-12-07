@@ -1,11 +1,12 @@
-import { BUSINESS_INFO } from '@/lib/site-config';
+import { shippingQuote } from '@/lib/shipping';
+import type { Product } from '@/lib/types';
 
 // Shipping and return details for Product Offer markup (Google Merchant listings).
 // Values mirror the Delivery, Returns & Store Policies page and the checkout rules in lib/order.ts.
 const day = (minValue: number, maxValue: number) => ({ '@type': 'QuantitativeValue', minValue, maxValue, unitCode: 'DAY' });
 
-export function offerShippingDetails(price: number) {
-  const rate = price >= BUSINESS_INFO.freeDeliveryThreshold ? 0 : 75;
+export function offerShippingDetails(product: Product) {
+  const rate = shippingQuote([product], product.price).fee;
   return {
     '@type': 'OfferShippingDetails',
     shippingRate: { '@type': 'MonetaryAmount', value: rate, currency: 'AUD' },

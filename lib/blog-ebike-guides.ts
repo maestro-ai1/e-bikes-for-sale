@@ -159,7 +159,7 @@ export const EBIKE_GUIDE_POSTS: BlogPost[] = [
       },
       {
         "q": "Is there a minimum order or delivery fee?",
-        "a": "There is no minimum order. Metropolitan delivery is free on orders of $500 or more, and smaller orders pay a $75 flat delivery fee."
+        "a": "There is no minimum order. On smaller orders, small parcels pay $12.95 and ship free from $149, bulky items such as scooters, child seats and car racks pay $29.95, and bikes and electric scooters pay $75. Orders of $500 or more ship free to metropolitan addresses."
       },
       {
         "q": "What are the running costs of an e-bike?",

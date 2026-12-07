@@ -78,7 +78,7 @@ export default function StructuredData() {
       price: p.price,
       availability: p.inStock ? 'https://schema.org/InStock' : 'https://schema.org/OutOfStock',
       itemCondition: 'https://schema.org/NewCondition',
-      shippingDetails: offerShippingDetails(p.price),
+      shippingDetails: offerShippingDetails(p),
       hasMerchantReturnPolicy: OFFER_RETURN_POLICY,
       seller: {
         '@type': 'Organization',

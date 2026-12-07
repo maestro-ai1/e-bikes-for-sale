@@ -29,7 +29,7 @@ export default function AboutPage() {
           <ul className="mt-3 list-disc space-y-1.5 pl-5 text-gray-700">
             <li>Every pedal-assist e-bike we list follows the Australian EN 15194 rules: 250W motor, assistance cuts out at 25 km/h.</li>
             <li>Each product page lists the specifications, price and photos so you can compare before you buy.</li>
-            <li>There is no minimum order, with free delivery over ${BUSINESS_INFO.freeDeliveryThreshold} to metropolitan Australia.</li>
+            <li>There is no minimum order, with free delivery over ${BUSINESS_INFO.freeDeliveryThreshold} to metropolitan Australia, and from $149 when your cart holds only small parcel items.</li>
             <li>You can pay by PayID, bank transfer (Osko/EFT) or crypto.</li>
           </ul>
         </section>

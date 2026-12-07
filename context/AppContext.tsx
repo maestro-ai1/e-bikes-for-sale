@@ -1,5 +1,6 @@
 'use client';
 
+import { shippingQuote } from '@/lib/shipping';
 import React, { createContext, useContext, useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
 import { Product, CartItem, AddOnItem, BlogPost } from '@/lib/types';
@@ -289,12 +290,12 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     return total + itemUnit * item.quantity;
   }, 0);
 
-  // Free shipping over threshold ($500)
-  const shippingCost = cartSubtotal >= BUSINESS_INFO.freeDeliveryThreshold || cartSubtotal === 0 ? 0 : 75;
+  // Tiered delivery rates (lib/shipping.ts), the same rule the server uses to price the order
+  const shippingCost = shippingQuote(cart.map((i) => i.product), cartSubtotal).fee;
 
   // 10% Crypto discount
   const cryptoDiscountAmount = isCryptoPayment ? Math.round(cartSubtotal * (BUSINESS_INFO.cryptoDiscountPercentage / 100)) : 0;
-  const cartTotal = Math.max(0, cartSubtotal - cryptoDiscountAmount + shippingCost);
+  const cartTotal = Math.round(Math.max(0, cartSubtotal - cryptoDiscountAmount + shippingCost) * 100) / 100;
 
   // Compare functions
   const toggleCompare = (prod: Product) => {

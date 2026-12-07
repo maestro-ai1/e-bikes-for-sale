@@ -1,5 +1,7 @@
 import { PRODUCTS, COMMON_ADDONS, BUSINESS_INFO } from '@/lib/data';
 import { REPLY, SITE, type PaymentMethod } from '@/lib/reply-config';
+import { shippingQuote } from '@/lib/shipping';
+import type { Product } from '@/lib/types';
 
 // ───────────────────────── IDs ─────────────────────────
 /** Short, human, collision-resistant. No 0/O/1/I/L so it can be read over the phone. Minted client-side at checkout. */
@@ -76,6 +78,7 @@ export interface PricedItem { name: string; quantity: number; lineTotal: number;
 export function priceOrder(items: OrderItemInput[], paymentMethod: string) {
   const priced: PricedItem[] = [];
   let subtotal = 0;
+  const lines: (Product | undefined)[] = [];
   for (const it of items) {
     const qty = Math.floor(Number(it.quantity));
     if (!qty || qty < 1 || qty > 50) return { ok: false as const, error: 'invalid-quantity' };
@@ -94,12 +97,13 @@ export function priceOrder(items: OrderItemInput[], paymentMethod: string) {
       if (a) { unit += a.price; addOnNames.push(a.name); }
     }
     const lineTotal = unit * qty;
+    lines.push(product);
     subtotal += lineTotal;
     priced.push({ name: product ? product.name : addon!.name, quantity: qty, lineTotal, size, addOns: addOnNames.length ? addOnNames : undefined });
   }
-  const shipping = subtotal >= BUSINESS_INFO.freeDeliveryThreshold || subtotal === 0 ? 0 : 75;
+  const shipping = shippingQuote(lines, subtotal).fee;
   const cryptoDiscount = paymentMethod === 'crypto' ? Math.round(subtotal * (BUSINESS_INFO.cryptoDiscountPercentage / 100)) : 0;
-  const total = Math.max(0, subtotal - cryptoDiscount + shipping);
+  const total = Math.round(Math.max(0, subtotal - cryptoDiscount + shipping) * 100) / 100;
   return { ok: true as const, items: priced, subtotal, shipping, cryptoDiscount, total };
 }
 

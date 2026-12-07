@@ -38,7 +38,7 @@ const ANNOUNCEMENT_SLIDES = [
   {
     id: 2,
     icon: Truck,
-    text: `Free Delivery on Orders Over $${BUSINESS_INFO.freeDeliveryThreshold}`,
+    text: `Free Delivery Over $${BUSINESS_INFO.freeDeliveryThreshold} | Small Parcels Free From $149`,
     sub: 'Available across all Australian metropolitan postcodes',
   },
   {

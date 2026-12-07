@@ -310,7 +310,7 @@ export const HOMEPAGE_FAQS: FAQItem[] = [
   },
   {
     question: 'Is there a minimum order amount?',
-    answer: 'No. You can order any item on its own. Metropolitan delivery is free on orders of $500 (AUD) or more, and smaller orders pay a $75 flat delivery fee.'
+    answer: 'No. You can order any item on its own. On smaller orders, small parcels pay $12.95 and ship free from $149, bulky items such as scooters, child seats and car racks pay $29.95, and bikes and electric scooters pay $75. Orders of $500 or more ship free to metropolitan addresses.'
   },
   {
     question: 'Which areas do you deliver to?',

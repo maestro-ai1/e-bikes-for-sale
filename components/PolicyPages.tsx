@@ -79,8 +79,11 @@ export default function PolicyPages({ asSection = false }: { asSection?: boolean
             </p>
             <div className="bg-white p-4 rounded-2xl border border-gray-200 space-y-2 text-xs">
               <p><strong>Minimum Order Amount:</strong> None. You can order any item on its own.</p>
-              <p><strong>Free Delivery Threshold:</strong> Orders of ${BUSINESS_INFO.freeDeliveryThreshold} AUD or more receive 100% Free Standard Metropolitan Delivery across Australian capital cities.</p>
-              <p><strong>Orders Under Threshold:</strong> Flat-rate heavy-freight fee of $75 AUD for regional or sub-threshold orders.</p>
+              <p><strong>Free Delivery:</strong> Orders of ${BUSINESS_INFO.freeDeliveryThreshold} AUD or more receive Free Standard Metropolitan Delivery across Australian capital cities. Carts holding only small parcel items ship free from $149 AUD.</p>
+              <p><strong>Small parcels</strong> (gloves, helmets, small accessories and parts): $12.95 AUD.</p>
+              <p><strong>Bulky items</strong> (push and stunt scooters, child seats, car bike racks, trainers and battery kits): $29.95 AUD.</p>
+              <p><strong>Bikes, trikes and electric scooters:</strong> $75 AUD.</p>
+              <p>A mixed order pays only the highest of these fees. For regional or remote addresses, contact us before ordering to confirm freight.</p>
             </div>
           </section>
 
