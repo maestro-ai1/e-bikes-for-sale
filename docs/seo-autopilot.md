@@ -44,3 +44,7 @@ Paths below are relative to `C:\claude projects\e bikes for sale`.
 ## Open items (2026-12-09)
 - Merchant Center: business details not verified, products hidden. Owner only.
 - Confirm the legal name and address shown on the site are the registered ones.
+
+## Run log
+- 2026-12-09 run 1: 0 posts published. Of 746 unused bank rows (T/C, KD<=29, vol>=50), nearly all are spelling or word-order variants of the 45 existing guides (folding, fat tyre, used, cheap, mountain, kits, cost, cargo), which the gate rejects. Three distinct topics remain: `e bike lighting` (110/KD6), `ebike screen` (110/KD8), `charger for e bike` (210/KD6, plus `48v ebike charger`, `battery charger ebike`). They are not written yet because the product pages for lights and the DiroDi charger have no specs (a guide would have to invent facts), and the Yakima LightMate is a car-rack light, not a bike light. Fill in specs first (or add products), then write them. The batch 3 queue in `batch3-keywords.js` (n 41-52) is all variants of existing posts: do not build it.
+- Site check: sitemap 475 URLs, 83 sampled (all blog + 40 random) returned 200; no stale minimum-order or old delivery text in app, lib or components.
