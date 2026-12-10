@@ -30,6 +30,11 @@ const GUIDE = {
   infants: { label: 'Bike helmets for infants: fit, standards and when to wait', href: '/blog/bike-helmets-for-infants-guide' },
   mods: { label: 'Ebike mods: what is legal, safe and warranty-friendly', href: '/blog/ebike-mods-legal-guide' },
   basket: { label: 'Bike with basket in the front: electric options', href: '/blog/bike-with-basket-in-the-front-electric-guide' },
+  panniers: { label: 'Bicycle panniers: how to choose bags for your rack and load', href: '/blog/bicycle-panniers-buying-guide-australia' },
+  ortlieb: { label: 'Ortlieb panniers: Back-Roller Classic size, load and fit', href: '/blog/ortlieb-back-roller-classic-panniers-australia' },
+  rearBasket: { label: 'Bike basket for back racks: how to choose and fit one', href: '/blog/rear-bike-basket-guide-australia' },
+  frontBasket: { label: 'Front bike basket: handlebar fit, load limits and safe use', href: '/blog/front-bike-basket-guide-australia' },
+  rearLight: { label: 'Rear bike light: how to choose one drivers see', href: '/blog/rear-bike-light-guide-australia' },
 } satisfies Record<string, GuideLink>;
 
 const PATH_GUIDES: Record<string, GuideLink[]> = {  '/ebikes': [GUIDE.size, GUIDE.motor],
@@ -74,4 +79,13 @@ const PATH_GUIDES_2: Record<string, GuideLink[]> = {
   '/ebikes': [GUIDE.reviews, GUIDE.australian],
 };
 
-export const guideLinksFor = (path: string): GuideLink[] => [...(PATH_GUIDES[path] ?? []), ...(PATH_GUIDES_2[path] ?? [])];
+// Accessory guides (blog batch 4, December 2026): inbound links from the accessory, commuter, cargo and cruiser pages
+const PATH_GUIDES_4: Record<string, GuideLink[]> = {
+  '/e-bike-accessories': [GUIDE.panniers, GUIDE.ortlieb, GUIDE.rearBasket, GUIDE.frontBasket, GUIDE.rearLight],
+  '/ebikes/electric-commuter-bikes': [GUIDE.panniers, GUIDE.rearLight],
+  '/ebikes/electric-cargo-bikes': [GUIDE.rearBasket],
+  '/ebikes/electric-cruiser-bikes': [GUIDE.frontBasket],
+  '/e-bike-helmets': [GUIDE.rearLight],
+};
+
+export const guideLinksFor = (path: string): GuideLink[] => [...(PATH_GUIDES[path] ?? []), ...(PATH_GUIDES_2[path] ?? []), ...(PATH_GUIDES_4[path] ?? [])];
