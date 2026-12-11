@@ -35,6 +35,11 @@ const GUIDE = {
   rearBasket: { label: 'Bike basket for back racks: how to choose and fit one', href: '/blog/rear-bike-basket-guide-australia' },
   frontBasket: { label: 'Front bike basket: handlebar fit, load limits and safe use', href: '/blog/front-bike-basket-guide-australia' },
   rearLight: { label: 'Rear bike light: how to choose one drivers see', href: '/blog/rear-bike-light-guide-australia' },
+  locks: { label: 'Best bike locks Australia: how to choose for your e-bike', href: '/blog/best-bike-locks-australia' },
+  charger: { label: 'Charger for e bike: matching voltage, connector and battery', href: '/blog/e-bike-charger-buying-guide-australia' },
+  mens: { label: "Men's electric bicycle: frame, motor and size guide", href: '/blog/mens-electric-bikes-guide-australia' },
+  black: { label: 'Black e bikes: finishes, visibility and models', href: '/blog/black-electric-bikes-australia' },
+  inch20: { label: '20 electric bicycle: what 20-inch wheels mean', href: '/blog/20-inch-electric-bike-guide' },
 } satisfies Record<string, GuideLink>;
 
 const PATH_GUIDES: Record<string, GuideLink[]> = {  '/ebikes': [GUIDE.size, GUIDE.motor],
@@ -81,11 +86,16 @@ const PATH_GUIDES_2: Record<string, GuideLink[]> = {
 
 // Accessory guides (blog batch 4, December 2026): inbound links from the accessory, commuter, cargo and cruiser pages
 const PATH_GUIDES_4: Record<string, GuideLink[]> = {
-  '/e-bike-accessories': [GUIDE.panniers, GUIDE.ortlieb, GUIDE.rearBasket, GUIDE.frontBasket, GUIDE.rearLight],
-  '/ebikes/electric-commuter-bikes': [GUIDE.panniers, GUIDE.rearLight],
+  '/e-bike-accessories': [GUIDE.panniers, GUIDE.ortlieb, GUIDE.rearBasket, GUIDE.frontBasket, GUIDE.rearLight, GUIDE.locks, GUIDE.charger],
+  '/ebikes/electric-commuter-bikes': [GUIDE.panniers, GUIDE.rearLight, GUIDE.mens, GUIDE.locks],
   '/ebikes/electric-cargo-bikes': [GUIDE.rearBasket],
-  '/ebikes/electric-cruiser-bikes': [GUIDE.frontBasket],
-  '/e-bike-helmets': [GUIDE.rearLight],
+  '/ebikes/electric-cruiser-bikes': [GUIDE.frontBasket, GUIDE.black],
+  '/e-bike-helmets': [GUIDE.rearLight, GUIDE.locks],
+  '/electric-bike-batteries': [GUIDE.charger],
+  '/e-bike-parts': [GUIDE.charger],
+  '/ebikes/folding-e-bike': [GUIDE.inch20],
+  '/ebikes/fat-tyre-electric-bicycle': [GUIDE.inch20, GUIDE.black],
+  '/electric-hybrid-bikes': [GUIDE.mens],
 };
 
 export const guideLinksFor = (path: string): GuideLink[] => [...(PATH_GUIDES[path] ?? []), ...(PATH_GUIDES_2[path] ?? []), ...(PATH_GUIDES_4[path] ?? [])];
