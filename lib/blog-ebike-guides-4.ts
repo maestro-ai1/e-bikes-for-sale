@@ -696,5 +696,348 @@ export const EBIKE_GUIDE_POSTS_4: BlogPost[] = [
       }
     ],
     "isoDate": "2026-12-10"
+  },
+  {
+    "id": "guide-71",
+    "slug": "bike-rack-for-car-guide-australia",
+    "title": "Bike Rack for Car: Tow Ball, Hitch or Roof Rack Guide",
+    "seoTitle": "Bike Rack for Car: Tow Ball, Hitch or Roof Guide",
+    "excerpt": "Choosing a bike rack for car use starts with your tow bar and bike weight. Compare tow ball, hitch and roof racks, with real prices and e-bike limits.",
+    "content": "The right bike rack for car trips depends on three things: what your car can tow or carry, how many bikes you need to move and how heavy they are. A rack that suits a light road bike may be wrong for a 25 kg e-bike, and a rack that needs a tow bar is no use on a car without one. This guide explains the main types of bike racks for cars, how to check weight limits, what to do if you have no tow bar and what we stock. We list racks from Buzzrack, Yakima, Thule and Ezigrip, so we compare real models and prices instead of describing racks we do not sell.\n\n![bike rack for car: Buzzrack Buzzybee 2 - 2 Bike Tow Ball Platform Rack](/images/products/buzzrack-buzzybee-2-2-bike-tow-ball-platform-rack.webp#800x600)\n\n## Choosing the right type of car bike rack\n\nCar bike racks come in three families. Tow ball racks clamp onto the ball on your tow bar, hitch racks slot into a hitch receiver and roof racks sit on your roof bars. Each family suits a different car, a different number of bikes and a different amount of effort. Start by looking at what your car already has, because that decides which family you can use.\n\nA platform rack carries bikes on trays and tends to be easier to load, while a roof rack keeps the back of the car clear and needs a lift to load. Our [towbar bike racks](/bike-racks) range lists all three types, and the table below compares a selection with current prices. Electric bike racks for cars are the same designs, but the weight rating matters far more. A rack for bike on car duty is only as good as the tow bar or roof bars under it. If you carry an e-bike, read the weight section before you choose, because the rack and the tow bar both set limits.\n\n## Tow ball, hitch and roof racks compared\n\nA tow ball platform rack, such as the Buzzrack Buzzybee 2 at $379, carries two bikes on trays and clamps to the tow ball. It is quick to load, because you wheel the bike on and strap the wheels. A hitch rack, such as the Buzzrack Buzzybee H2 at $279 or the Yakima HoldUp EVO 2 at $459, slots into a hitch receiver instead of clamping to the ball. Both types are stable and kind to your car paint.\n\nRoof racks hold bikes upright or by the wheel. We list the Yakima FrontLoader 1 wheel-mount roof rack with locks at $239. A roof rack suits a car without a tow bar, but you lift the bike overhead, which is harder with a heavy e-bike. For the general idea of how carriers work, see [Bicycle carrier (Wikipedia)](https://en.wikipedia.org/wiki/Bicycle_carrier).\n\n## Carrying e-bikes: weight limits that matter\n\nAn e-bike is heavier than most bikes, and that is where racks fail. Every rack states a maximum weight per bike and a total load. For the Buzzybee 2, retailer listings give 20 kg per bike and 40 kg in total, with a rack weight of about 8.3 kg, though one listing gives lower figures, so confirm the version you buy with us or the maker. Many e-bikes weigh more than 20 kg, so check your bike on a scale first.\n\nThe tow bar has a limit too. The nose weight rating of your tow bar caps what the rack, the bikes and the load can weigh together, and the rack rating alone does not set the real limit. Remove the battery before you load, since it takes several kilograms off the bike and protects it from rain and vibration. Our [e-bike accessories](/e-bike-accessories) range lists the accessories that help you carry the battery safely.\n\n## If your car has no tow bar\n\nIf your car has no tow bar, you have two sensible options. A bike rack for car roofs, such as the FrontLoader, needs roof bars and a rack that clamps the front wheel or the frame. Alternatively, you can have a tow bar fitted, which opens up tow ball and hitch racks and also lets you carry more bikes. Fitting needs a licensed fitter and a compatible vehicle, so ask a specialist before you commit.\n\nPeople often search for a bike rack for car without tow bar because roof racks look cheaper, and the rack itself often is. The cost moves to the roof bars, and to the effort of lifting the bike up. If you ride an e-bike or travel with more than two bikes, a tow bar plus a platform rack is usually the easier long-term answer. Our [e bikes australia](/ebikes) bikes are lighter and can suit a boot instead of a rack. If you want to carry three bikes, a 3 bike rack for car use needs a tow ball rack rated for the total weight, and the Thule below is our three-bike option.\n\n## Car bike racks in our range\n\nWe list nine racks. At the lower end, the Yakima FrontLoader 1 roof rack with locks is $239 and the Buzzrack Buzzybee H2 hitch rack for two bikes is $279. The Buzzrack Buzzybee 2 tow ball platform rack is $379, the Ezigrip Enduro 2 tow ball rack is $449 and the Yakima HoldUp EVO 2 hitch platform rack is $459. The Buzzrack Buzzybee H4 hitch rack for four bikes is $479, and for three bikes there is the Thule Euroway G2 tow ball rack at $719. The Yakima FoldClick EVO 2 is $949 and the EVO 3 is $999.\n\nOur shop listings do not carry full spec sheets, so ask us to confirm weight limits, fit and stock for your car and bike before you order. The table shows current prices at the time of writing.\n\n| Model | Brand | Price (AUD) |\n| [Buzzrack Buzzybee 2 - 2 Bike Tow Ball Platform Rack](/product/buzzrack-buzzybee-2-2-bike-tow-ball-platform-rack) | Buzzrack | $379 |\n| [Buzzrack Buzzybee H2 - 2 Bike Hitch Mount Rack](/product/buzzrack-buzzybee-h2-2-bike-hitch-mount-rack) | Buzzrack | $279 |\n| [Yakima HoldUp EVO 2'' - 2 Bike Hitch Platform Rack](/product/yakima-holdup-evo-2-2-bike-hitch-platform-rack) | Yakima | $459 |\n| [Thule Euroway G2 3 Bike Tow Ball Rack](/product/thule-euroway-g2-3-bike-tow-ball-rack) | Thule | $719 |\n| [Yakima FrontLoader 1 Bike Wheel Mount Roof Rack with Locks](/product/yakima-frontloader-1-bike-wheel-mount-roof-rack-with-locks) | Yakima | $239 |\n\nPrices are the current listed prices at the time of writing and can change. Check each product page for the latest price and stock.\n\n## Fitting, loading and number plates\n\nFit the rack to the tow ball or hitch exactly as the maker describes, then wiggle it hard before you load a bike. Load the heaviest bike closest to the car, and strap both wheels and the frame. Re-check the straps after a few kilometres, because vibration loosens them. Do not exceed the rack rating, the tow bar rating or the stated number of bikes.\n\nA rack can hide your car number plate and rear lights, and the rules differ between states. A number plate and light holder is the common answer, and we list the Yakima LightMate ANZ rear light and number plate holder at $134, though you should ask us to confirm it suits your rack. Wear a certified helmet when you reach the trail; our [folding electric bike](/ebikes/folding-e-bike) range covers the standard.\n\n## Before you buy: checks and delivery\n\nBefore you order, measure your tow bar type, check the rack rating against your heaviest bike and confirm how many bikes you need to carry. Racks ship as bulky items for $29.95 and ship free on orders from $500, and there is no minimum order. Ask us to confirm availability, because stock moves quickly.\n\nIf you are still choosing a bike, our [e bike parts](/e-bike-parts) range lists e-bikes for commuting, touring and trails. For riding advice and bike news in Australia, see [Bicycle Network, Australia](https://www.bicyclenetwork.com.au/).\n\nA good bike rack for car travel matches your tow bar, your bike weight and the number of bikes you carry. Check the rack rating and the nose weight, take the battery off an e-bike before loading and confirm your number plate stays visible. Start with the [Buzzrack Buzzybee 2 - 2 Bike Tow Ball Platform Rack](/product/buzzrack-buzzybee-2-2-bike-tow-ball-platform-rack), then compare it with the other racks in the table above.",
+    "category": "Buying Guides",
+    "readTime": "8 min read",
+    "date": "December 2026",
+    "author": "e bikes for sale team",
+    "image": "/images/blog/blog-bike-rack-for-car.webp",
+    "altText": "Bike rack for car: Buzzrack Buzzybee 2 tow ball platform rack",
+    "tags": [
+      "bike rack for car",
+      "bike racks for cars",
+      "electric bike racks for cars",
+      "bike rack for car without tow bar",
+      "3 bike rack for car",
+      "rack for bike on car"
+    ],
+    "faqs": [
+      {
+        "q": "Do I need a tow bar to carry bikes on my car?",
+        "a": "Not always. Tow ball and hitch racks need a tow bar, but a roof rack clamps to roof bars instead. If you carry heavy e-bikes or more than two bikes, a tow bar and platform rack is usually easier to load."
+      },
+      {
+        "q": "Can a car rack carry an e-bike?",
+        "a": "Yes, if the rack is rated for the weight. Check the maximum weight per bike and the tow bar nose weight, because many e-bikes exceed 20 kg. Take the battery off before loading to reduce weight."
+      },
+      {
+        "q": "Is a platform rack better than a hanging rack?",
+        "a": "A platform rack is easier to load with a heavy bike, because you wheel it on and strap the wheels. A hanging rack holds bikes by the frame and can be cheaper. For e-bikes, a platform rack is usually the safer choice."
+      },
+      {
+        "q": "Will the rack cover my number plate or lights?",
+        "a": "It can, and the rules vary by state. A number plate and light holder is the usual fix, and we list one. Ask us to confirm it suits your rack, and check your own state rules."
+      },
+      {
+        "q": "How many bikes can I carry?",
+        "a": "It depends on the rack. We list racks for one bike, two bikes, three bikes and four bikes. Check the maker rating for total weight and the tow bar nose weight before you load several bikes."
+      }
+    ],
+    "productSlug": "buzzrack-buzzybee-2-2-bike-tow-ball-platform-rack",
+    "sources": [
+      {
+        "label": "Bicycle carrier (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Bicycle_carrier"
+      },
+      {
+        "label": "Bicycle Network, Australia",
+        "url": "https://www.bicyclenetwork.com.au/"
+      }
+    ],
+    "related": [
+      {
+        "label": "Folding Ebike Guide: Commute, Caravan and Small Spaces",
+        "href": "/blog/folding-ebike-guide-australia"
+      },
+      {
+        "label": "Bicycle Panniers: How to Choose Bags for Your Rack and Load",
+        "href": "/blog/bicycle-panniers-buying-guide-australia"
+      },
+      {
+        "label": "Best Bike Locks Australia: How to Choose for Your E-Bike",
+        "href": "/blog/best-bike-locks-australia"
+      }
+    ],
+    "isoDate": "2026-12-10"
+  },
+  {
+    "id": "guide-72",
+    "slug": "bike-phone-holder-guide-australia",
+    "title": "Bike Phone Holder: How to Choose One That Stays Put",
+    "seoTitle": "Bike Phone Holder: How to Choose One That Stays Put",
+    "excerpt": "A bike phone holder should keep your phone steady over bumps. Compare silicone and locking mounts, check handlebar fit and see the two holders we stock.",
+    "content": "A good bike phone holder keeps your phone in view for maps and music without letting it rattle loose. The choice matters more than it seems, because a weak mount can drop your phone on a bump, and vibration can harm a phone camera over time. This guide explains what a phone holder for bike riding must do, how silicone holders and locking mounts differ, how to check handlebar fit and what to know about e-bikes and phone use. We list two holders, the Quad Lock Out Front Mount V3 and the Bone Bike Tie 5, so we compare those two honestly instead of ranking brands we do not sell.\n\n![bike phone holder: Quad Lock Out Front Mount V3](/images/products/quad-lock-out-front-mount-v3.webp#800x600)\n\n## What a good phone holder must do\n\nA holder has three jobs. It must grip the phone so it cannot fall out on a kerb or a rough path. It must sit where you can see the screen without taking your eyes far off the road. And it must go on and off quickly, because you will not want to leave a phone on a parked bike.\n\nHow it grips is the main difference between designs. Some holders wrap the phone in silicone, while others use a case with a locking adapter. Neither is wrong, but they suit different riders. Any phone holder bike mount should also let you rotate the phone between portrait and landscape, so check that before you buy, and make sure the phone does not cover the front camera or the charging port you may need on a long ride. Our [electric bicycle accessories](/e-bike-accessories) range lists the phone holders and other gear we stock, and the table below compares our two holders with current prices.\n\n## Silicone holders and locking mounts compared\n\nThe Bone Bike Tie 5 at $45 is a silicone holder. You stretch the silicone around the phone, and it holds the phone on the handlebar. Retailer listings say it fits phones from about 4.7 to 7.2 inches, and that it keeps Face ID usable. Silicone is simple, cheap to replace and works with any case. Its limit is that a stretched band is only as secure as the stretch, so check it before every ride.\n\nThe Quad Lock Out Front Mount V3 at $49 uses a locking system. You fit a Quad Lock case or adapter to the phone, and the phone twists into the mount and locks. It is quicker to remove and feels more secure over rough ground, but it needs the matching case. A mountain bike phone holder is usually a locking type for that reason, and the same logic applies on a rough gravel path.\n\n## Handlebar size and where the mount sits\n\nCheck your handlebar before you buy any bike phone mount. Quad Lock mounts are sold by handlebar diameter. Most retailer listings say the V3 fits 35 mm bars with spacers in the box for 31.8, 25.4 and 22 mm bars, and one listing says it fits round bars only. Flat, aero or oversize bars may not suit it. For the layout of bars and stems, see [Bicycle handlebar (Wikipedia)](https://en.wikipedia.org/wiki/Bicycle_handlebar).\n\nThe mount sits on the bars or reverses to sit over the stem, so check there is space beside your brake levers, bell and light. On an e-bike, the display and control pad also need room. Measure first, and ask us to confirm fit for your model if you are unsure.\n\n## Vibration, e-bike displays and your phone\n\nVibration is the quiet enemy of a phone. Constant high-frequency shaking from a bike can harm the optical stabilisation in some phone cameras, and the risk is higher on rough roads and on motorised bikes. If you care about your camera, choose a mount that damps vibration, or take photos with the phone in your pocket. This is a general warning that phone makers have published for some models, so check your own phone brand.\n\nAn e-bike phone holder faces the same shaking and adds one more concern: the display. Keep the phone clear of the e-bike display and the wiring, so neither blocks the other. Our [commuter ebikes](/ebikes/electric-commuter-bikes) bikes carry their controls on the handlebar, so check there is room before you fit a holder. Many riders searching for an e bike phone holder find that the display, the light and the brake levers already fill the bars, so measure the free length of tube first. Bike phone holders that mount on the stem free the bars, and the Quad Lock V3 can be reversed to sit over the stem.\n\n## Phone holders in our range\n\nWe list two holders. The Quad Lock Out Front Mount V3 is $49 and the Bone Bike Tie 5 is $45. Our shop listings do not carry full spec sheets, so ask us to confirm size, fit and stock before you order. The Quad Lock needs a Quad Lock case or adapter for your phone, which is sold separately, so budget for that. The Bone holder needs no case.\n\nThe table shows current prices at the time of writing. If you ride rough trails, our [electric mountain bike](/ebikes/electric-mountain-bike) range lists bikes with the handlebar space to fit a mount, and the locking type is the safer pick there. For a mixed commuter, either holder works.\n\n| Model | Brand | Price (AUD) |\n| [Quad Lock Out Front Mount V3](/product/quad-lock-out-front-mount-v3) | Quad Lock | $49 |\n| [Bone Collection Bike Tie 5 Handlebar Phone Holder Black](/product/bone-collection-bike-tie-5-handlebar-phone-holder-black) | Bone | $45 |\n\nPrices are the current listed prices at the time of writing and can change. Check each product page for the latest price and stock.\n\n## Navigation, safety and legal sense\n\nA phone is a good navigation tool, but riding is not the time to scroll. Set your route before you go, use voice or a glance, and stop to change anything. Rules about phone use on bikes differ between states, so check yours. Many riders prefer a dedicated bike computer for navigation, and our guide to bike computers covers that option.\n\nWear a certified helmet and keep both hands near the bars on rough ground. Our [electric bike helmet](/e-bike-helmets) range covers the helmet standard. A phone holder does not make the phone waterproof, so use a case or a rain cover in wet weather.\n\n## Care, fit and delivery\n\nCheck the holder before each ride: pull the phone, twist it and look for wear. Wash a silicone holder with mild soap and replace it if it stretches or cracks. Keep the mount clean as well, because grit in the locking parts makes them wear, and wipe the case and the adapter after a wet ride. If you use a power bank on a long ride, route the cable so it cannot snag on the bars or the brake lever. Keep the mount bolts tight, because vibration loosens them. If you leave the bike parked, take the phone with you. Small parcels ship for $12.95 and ship free from $149, and there is no minimum order.\n\nFor bike advice in Australia, see [Bicycle Network, Australia](https://www.bicyclenetwork.com.au/). If you are still choosing a bike, start with our [ebike](/ebikes) range.\n\nThe best bike phone holder is the one that holds your phone through the roughest part of your ride. Measure your handlebar, decide between silicone and locking, and keep the phone clear of your display and brake levers. Start with the [Quad Lock Out Front Mount V3](/product/quad-lock-out-front-mount-v3), then compare it with the silicone option in the table above.",
+    "category": "Buying Guides",
+    "readTime": "8 min read",
+    "date": "December 2026",
+    "author": "e bikes for sale team",
+    "image": "/images/blog/blog-bike-phone-holder.webp",
+    "altText": "Bike phone holder: Quad Lock Out Front Mount V3 for handlebars",
+    "tags": [
+      "bike phone holder",
+      "phone holder for bike",
+      "e bike phone holder",
+      "mountain bike phone holder",
+      "bike phone holders",
+      "phone holder bike mount"
+    ],
+    "faqs": [
+      {
+        "q": "Will vibration damage my phone camera?",
+        "a": "It can. High-frequency vibration can harm the stabilisation in some phone cameras, so a damped mount helps and a pocket is safest for rough rides. Check your own phone maker guidance and avoid long rides on motorised bikes with an exposed camera."
+      },
+      {
+        "q": "Does a phone holder fit e-bike handlebars?",
+        "a": "Often, but check the diameter and the space around the display and brake levers. The Quad Lock V3 listings say 35 mm bars with spacers for smaller sizes. Ask us to confirm fit for your model before you order."
+      },
+      {
+        "q": "Is a silicone holder as secure as a locking mount?",
+        "a": "A locking mount is usually more secure on rough ground, and it is quicker to remove. A silicone holder is cheaper, works with any case and suits commuting. Check the stretch before each ride either way."
+      },
+      {
+        "q": "Can I use a phone holder in the rain?",
+        "a": "The holder keeps the phone in place, but it does not make the phone waterproof. Use a waterproof case or a rain cover in wet weather, and take the phone off when you park the bike."
+      },
+      {
+        "q": "Can I use my phone for navigation while riding?",
+        "a": "Rules about phone use on bikes differ between states, so check yours. Set the route before you ride, glance rather than scroll and stop to change anything. A bike computer is another option."
+      }
+    ],
+    "productSlug": "quad-lock-out-front-mount-v3",
+    "sources": [
+      {
+        "label": "Bicycle handlebar (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Bicycle_handlebar"
+      },
+      {
+        "label": "Bicycle Network, Australia",
+        "url": "https://www.bicyclenetwork.com.au/"
+      }
+    ],
+    "related": [
+      {
+        "label": "Bike Computers for E-Bike Riders: GPS, Maps and Sensors",
+        "href": "/blog/bike-computers-guide-australia"
+      },
+      {
+        "label": "Bicycle Panniers: How to Choose Bags for Your Rack and Load",
+        "href": "/blog/bicycle-panniers-buying-guide-australia"
+      },
+      {
+        "label": "Rear Bike Light: How to Choose One That Drivers See",
+        "href": "/blog/rear-bike-light-guide-australia"
+      }
+    ],
+    "isoDate": "2026-12-10"
+  },
+  {
+    "id": "guide-73",
+    "slug": "bike-kickstand-guide-australia",
+    "title": "Bike Kickstand: Rear-Mount Fit, Weight and Wheel Size",
+    "seoTitle": "Bike Kickstand: Rear-Mount Fit, Weight and Wheel Size",
+    "excerpt": "A bike kickstand makes parking easier, but fit and weight matter on an e-bike. Compare rear-mount and side stands and see the two kickstands we stock.",
+    "content": "A bike kickstand holds your bike upright while you load shopping, lock up or stop to look at a map. It sounds simple, but the wrong kickstand can rattle, slip or fail under the weight of an e-bike. This guide explains why a kickstand is worth fitting, how rear-mount, centre-mount and side stands differ, how to check your wheel size and frame, and how to fit one safely. We list two adjustable rear-mount kickstands, from JetBlack and QBP, so we explain what those two do and what they do not. We do not state load ratings that the makers do not publish.\n\n![bike kickstand: JetBlack Universal Rear Mount Adjustable Kickstand 24-29''](/images/products/jetblack-universal-rear-mount-adjustable-kickstand-24-29.webp#800x600)\n\n## Why add a kickstand\n\nA bike without a stand has to lean against a wall, and that is a poor place for an e-bike. A kickstand keeps it upright wherever you stop, which matters when you load panniers, fit a child seat or put a phone in a holder. It also stops the bike from falling over and scratching the paint or bending the rear derailleur.\n\nA kickstand on a bike is most useful for commuters, shoppers and families who load and unload often. People who search for a kickstand for bike use usually want exactly that: a bike that stays up while they load it. Racers and weight-conscious riders often leave it off. If you want the stand to work reliably, ask a shop to fit it. If you load a rear basket or panniers, a stand makes the job easier, and our [e bike accessory](/e-bike-accessories) range lists the carrying gear we stock beside the stands.\n\n## Rear-mount, centre-mount and side stands\n\nThere are three common mounts. A rear-mount kickstand bolts behind the rear axle area and clamps to both chainstays, so the bike stands on a wide, stable base. A centre-mount stand clamps to the chainstays near the bottom bracket and is common on city bikes. A side stand bolts to one chainstay and holds the bike leaning to one side.\n\nBoth stands we list are rear-mount, adjustable designs for 24 to 29 inch wheels. A kickstand bike owner can adjust the length so the bike stands at the right angle. The JetBlack Universal Rear Mount is $35 and has a fold-and-deploy mechanism and a large footrest, according to retailer listings. A separate JetBlack chainstay version exists, so check you have the right model. For a general description of how stands work, see [Kickstand (Wikipedia)](https://en.wikipedia.org/wiki/Kickstand).\n\n## Will it fit your e-bike\n\nCheck three things before you buy a kickstand for a bike: wheel size, frame shape and brake type. Both stands we list fit 24 to 29 inch wheels, so they cover most adult bikes, including many e-bikes. A rear-mount stand needs space on the chainstays, and some frames have mudguard or rack mounts that block the clamp.\n\nBrake type matters on disc brake bikes, where the stand must not touch the caliper. The QBP rear-mount kickstand at $32 is listed as disc brake compatible, and the JetBlack listings also mention disc compatibility. On an e-bike, check the motor and battery position, because a mid-drive motor or a battery on the frame can crowd the clamp. Our [e bike spare parts](/e-bike-parts) range lists frame parts, and our [electric commuter bikes](/ebikes/electric-commuter-bikes) bikes often come with a stand already fitted.\n\n## Weight, load and parking safely\n\nAn e-bike is heavier than an ordinary bike, and a loaded e-bike is heavier again. A kickstand that is fine for a 12 kg commuter may bend under a 25 kg bike with panniers. Neither JetBlack nor QBP publishes a load rating that we could verify for the stands we list, so we do not claim one. Ask us to confirm before you order if you carry heavy loads, and consider a stronger stand or a rack instead.\n\nPark on firm, level ground, because a stand sinks into soft soil and slips on a slope. Load the bike after you park it, and remove heavy loads before you tip it onto the stand. Never leave a loaded e-bike on a stand where children can climb on it. Our [kids electric bike](/ebikes/kids-electric-bikes) range covers bikes for younger riders, but check stand and frame limits for any child bike.\n\n## Kickstands in our range\n\nWe list two adjustable rear-mount kickstands. The JetBlack Universal Rear Mount Adjustable Kickstand 24-29 inch is $35, and the QBP Rear Mount Adjustable Kickstand 24-29 inch is $32 and is listed as disc brake compatible. Our shop listings do not carry full spec sheets, so ask us to confirm fit, length range and stock before you order.\n\nThe table shows current prices at the time of writing. Small parcels ship for $12.95 and ship free on orders from $149, and there is no minimum order. If you want to fit a kickstand to a cargo bike or an e-bike with a rear rack, check the space first. Our [electric cargo bike](/ebikes/electric-cargo-bikes) page lists the cargo models.\n\n| Model | Brand | Price (AUD) |\n| [JetBlack Universal Rear Mount Adjustable Kickstand 24-29''](/product/jetblack-universal-rear-mount-adjustable-kickstand-24-29) | Jetblack | $35 |\n| [QBP Rear Mount Adjustable Kickstand 24-29'' (Disc Brake Compatible)](/product/qbp-rear-mount-adjustable-kickstand-24-29-disc-brake-compatible) | QBP | $32 |\n\nPrices are the current listed prices at the time of writing and can change. Check each product page for the latest price and stock.\n\n## Fitting a kickstand step by step\n\nFit the stand with the bike upright and the tyres inflated. Hold the stand against the chainstays and adjust the length so the bike stands a little off vertical, leaning slightly away from the stand. Tighten the bolts evenly and check that the stand clears the rear brake, the rear wheel and the pedals when folded.\n\nTighten the bolts again after a few rides, because vibration loosens them. If the stand rattles, add a rubber pad or a small cable tie to hold it up. A kickstand on bike chainstays that folds neatly and stays up is a sign it is fitted well. Do not fit a stand that needs drilling into a carbon frame, and ask a bike shop if you are not sure.\n\n## When a kickstand is the wrong choice\n\nA kickstand is not for every bike. Race bikes and light mountain bikes often skip it to save weight, and a mountain bike kickstand can catch on trail obstacles. Carbon chainstays can be damaged by a clamp, so check your frame maker advice. If you carry heavy loads, a stand with a large footrest is more stable than a small one.\n\nIf you often park beside a wall or a rail, a stand may not be needed at all. Lock the bike, and see our bike lock guide for advice. For riding and parking advice in Australia, see [Bicycle Network, Australia](https://www.bicyclenetwork.com.au/).\n\nThe right bike kickstand fits your wheel size, clears your brakes and holds the weight you carry. Check the frame space, tighten the bolts after a few rides and park on firm ground. Start with the [JetBlack Universal Rear Mount Adjustable Kickstand 24-29''](/product/jetblack-universal-rear-mount-adjustable-kickstand-24-29), then compare it with the other stand in the table above.",
+    "category": "Buying Guides",
+    "readTime": "8 min read",
+    "date": "December 2026",
+    "author": "e bikes for sale team",
+    "image": "/images/blog/blog-bike-kickstand.webp",
+    "altText": "Bike kickstand: JetBlack Universal Rear Mount Adjustable Kickstand",
+    "tags": [
+      "bike kickstand",
+      "kickstand for bike",
+      "kickstand on bike",
+      "kickstand bike",
+      "mountain bike kickstand"
+    ],
+    "faqs": [
+      {
+        "q": "Can I fit a kickstand to any bike?",
+        "a": "Not always. A rear-mount stand needs clear space on both chainstays, and some frames have mudguard or rack mounts in the way. Carbon chainstays can be damaged by a clamp, so check your frame maker advice or ask a bike shop."
+      },
+      {
+        "q": "Is a kickstand safe with a heavy e-bike?",
+        "a": "It depends on the stand and the load. Neither maker publishes a load rating we could verify, so we do not claim one. Ask us to confirm, park on firm ground and take heavy loads off before tipping the bike."
+      },
+      {
+        "q": "Does a kickstand fit a disc brake bike?",
+        "a": "Check the listing. The QBP rear-mount stand we stock is listed as disc brake compatible, and the JetBlack listings also mention disc compatibility. Check that the stand does not touch the caliper when fitted."
+      },
+      {
+        "q": "Can I fit one to a mountain bike?",
+        "a": "Yes, but many riders leave it off to save weight and avoid snags. A rear-mount stand for 24 to 29 inch wheels can fit a mountain bike, and our stands suit that range. Check your frame first."
+      },
+      {
+        "q": "How do I stop the kickstand rattling?",
+        "a": "Tighten the bolts evenly and again after a few rides. Add a small rubber pad to the foot, and make sure the stand folds all the way up and stays there. A stand that rattles is usually loose."
+      }
+    ],
+    "productSlug": "jetblack-universal-rear-mount-adjustable-kickstand-24-29",
+    "sources": [
+      {
+        "label": "Kickstand (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Kickstand"
+      },
+      {
+        "label": "Bicycle Network, Australia",
+        "url": "https://www.bicyclenetwork.com.au/"
+      }
+    ],
+    "related": [
+      {
+        "label": "Bicycle Panniers: How to Choose Bags for Your Rack and Load",
+        "href": "/blog/bicycle-panniers-buying-guide-australia"
+      },
+      {
+        "label": "Bike Basket for Back Racks: How to Choose and Fit One",
+        "href": "/blog/rear-bike-basket-guide-australia"
+      },
+      {
+        "label": "Bike With Basket in the Front: Electric Options for Shopping and Commuting",
+        "href": "/blog/bike-with-basket-in-the-front-electric-guide"
+      }
+    ],
+    "isoDate": "2026-12-10"
+  },
+  {
+    "id": "guide-74",
+    "slug": "ebike-for-delivery-australia",
+    "title": "Ebike for Delivery: What Matters for Daily Courier Work",
+    "seoTitle": "Ebike for Delivery: What Matters for Courier Work",
+    "excerpt": "An ebike for delivery needs a big battery, a strong rack and good brakes. See what matters for daily courier work and which bikes and trikes we list.",
+    "content": "An ebike for delivery is judged on different things from a weekend bike. You ride it for hours, carry a load, stop constantly and park it on the street, so battery size, braking and security matter more than top speed. This guide explains what courier and food delivery riding asks of an e-bike, how to think about battery and range, what racks and bags need, which bikes and trikes we list and what the rules say. We list cargo bikes, a trike and commuter e-bikes, so we say plainly which suit heavy loads and which suit lighter ones. We make no claims about any delivery company rules.\n\n![ebike for delivery: Pedal Nomad Cargo Electric Cargo Bike Blue Metal Grey](/images/products/pedal-nomad-cargo-electric-cargo-bike-blue-metal-grey.webp#800x600)\n\n## What delivery work asks of an e-bike\n\nDelivery work is stop-start riding with a load. The motor does a lot of the work, and the brakes do the rest. You stop at lights, pull away with weight on the back, ride in rain and park in busy places. A bike that is fine for a Sunday ride may feel underpowered or hard to stop with a full bag.\n\nThe features that matter most are a battery that lasts your shift, a rack that carries the load securely, brakes you trust and lights for night shifts. Comfort and a stable frame matter more than top speed. An ebike for food delivery usually carries a bag or a box, so look for a rack and a stable frame. Our [electric cargo bike](/ebikes/electric-cargo-bikes) range lists the cargo models, and our commuter page covers lighter bikes for smaller loads. Many riders searching for ebikes for delivery want a bike that does both jobs, but in practice a load decides the type.\n\n## Battery size and daily distance\n\nStart with how far you ride in a day. Add your trips, add a margin and compare the total with the listed range of the bike. Listed ranges are maker estimates in easy conditions, and they fall with a heavy load, hills and a high assist level. A battery that covers your shift with room to spare lasts longer than one you drain every day.\n\nThe Cube Touring Hybrid ONE 600 carries a 600 Wh Bosch PowerTube battery, which is a generous size for a long shift. A second battery or a spare pack is another way to extend a shift, and our [electric commuter bikes](/ebikes/electric-commuter-bikes) range lists the batteries we stock. Charge at the end of each day and avoid leaving a battery in a hot vehicle.\n\n## Racks, bags and carrying loads\n\nMost delivery bags are either backpacks or bags that sit on a rear rack. A rack puts the weight on the bike instead of your back, which keeps you cooler and more stable. The Cube Touring Hybrid ONE 600 comes with a rack, mudguards, lights and a kickstand fitted, which saves buying extras. The TDR electric tricycle at $1,129 has a basket, a rear rack and a trolley.\n\nIf you carry a bag on a rack, check the rack rating and strap the bag down. Add a good lock and a bright rear light. Our guides to rear baskets, bike locks and rear lights cover those accessories, and our [e-bike accessories](/e-bike-accessories) page lists the accessories we stock. Do not hang heavy bags from the handlebars, because they upset steering.\n\n## Brakes, lights and visibility\n\nDelivery riders spend a lot of time in traffic and at night. Lights are not optional, and brakes matter more with a load. Hydraulic disc brakes give strong, steady stopping in the wet, and the Cube Touring Hybrid ONE 600 lists them. Add reflective gear and a high-visibility vest if you ride after dark.\n\nA kickstand makes loading and unloading easier, and a lock keeps the bike safe at each stop. Take the battery with you if you leave the bike outside a venue. A helmet is a legal requirement for bike riders in Australia, so wear a certified one; our [electric bike batteries](/electric-bike-batteries) range lists helmets.\n\n## Delivery-ready bikes in our range\n\nWe do not list a bike built only for delivery, so these are the bikes we think suit it. The Cube Touring Hybrid ONE 600 is $3,299 with a Bosch Performance Line drive and a 600 Wh battery. The Pedal Nomad Cargo electric cargo bike is $3,499. The Cube Cargo Sport Dual Hybrid 1000 cargo bike is $6,999 with a Bosch drive. The TDR electric tricycle is $1,129 and carries a 480 Wh battery. The Addmotor CityTri e-310 foldable trike is $2,899.\n\nOur shop listings do not carry full spec sheets for every bike, so ask us to confirm load limits, range and stock before you order. The table shows current prices at the time of writing.\n\n| Model | Brand | Price (AUD) |\n| [Pedal Nomad Cargo Electric Cargo Bike Blue Metal Grey](/product/pedal-nomad-cargo-electric-cargo-bike-blue-metal-grey) | Pedal | $3,499 |\n| [Cube Touring Hybrid ONE 600 Electric Hybrid Bike](/product/cube-touring-hybrid-one-600) | Cube | $3,299 |\n| [TDR Electric Tricycle 48V 250W 10Ah with Basket and Rear Rack (White)](/product/tdr-electric-tricycle-48v-250w-10ah-white) | TDR | $1,129 |\n| [Cube Cargo Sport Dual Hybrid 1000 Electric Cargo Bike Flashwhite'n'Black](/product/cube-cargo-sport-dual-hybrid-1000-electric-cargo-bike-flashwhite-n-black) | Cube | $6,999 |\n\nPrices are the current listed prices at the time of writing and can change. Check each product page for the latest price and stock.\n\n## Cargo bikes and trikes for heavier loads\n\nA cargo bike has a longer frame or a front or rear load area, and it suits heavy or bulky loads. A trike stays upright when stopped, which helps with stop-start work, but it is wider and harder to filter through traffic. A commuter e-bike is lighter and quicker, and it suits small parcels and food bags.\n\nChoose by load, not by price. If you carry one bag at a time, a commuter bike with a rack is enough. If you carry boxes or groceries, a cargo bike or a trike is better. Wherever you ride, check the payload on the bike and the rack. For background on how delivery bikes work, see [Delivery bicycle (Wikipedia)](https://en.wikipedia.org/wiki/Delivery_bicycle). Our [e bikes australia](/ebikes) range lists all of our bikes.\n\n## Rules, security and running costs\n\nIn Australia, a pedal-assist e-bike with a motor up to 250 W that cuts out at 25 km/h is treated as a bicycle, while a more powerful one is a motor vehicle that needs registration, insurance and a licence, according to the NRMA summary in [NRMA: rules for e-scooters and e-bikes](https://www.mynrma.com.au/open-road/advice-and-how-to/road-safety/rules-for-e-scooters-and-e-bikes). Delivery platforms may have their own rules, so check with yours.\n\nBudget for running costs. Electricity for a battery is small, but tyres, brake pads and a chain wear faster with daily use. Lock the bike every time you stop, and keep the serial number and photos in case it is stolen. Small parcels ship for $12.95, bikes ship for $75 and orders over $500 ship free.\n\nThe right ebike for delivery has a battery that lasts your shift, a rack or load area you trust and brakes that stop a loaded bike. Add lights and a lock, check the rules for your platform and ask us to confirm the load limits. Start with the [Pedal Nomad Cargo Electric Cargo Bike Blue Metal Grey](/product/pedal-nomad-cargo-electric-cargo-bike-blue-metal-grey), then compare it with the other bikes in the table above.",
+    "category": "Buying Guides",
+    "readTime": "8 min read",
+    "date": "December 2026",
+    "author": "e bikes for sale team",
+    "image": "/images/blog/blog-ebike-for-delivery.webp",
+    "altText": "Ebike for delivery: Pedal Nomad Cargo electric cargo bike",
+    "tags": [
+      "ebike for delivery",
+      "ebikes for delivery",
+      "ebike for food delivery"
+    ],
+    "faqs": [
+      {
+        "q": "How big a battery do I need for delivery riding?",
+        "a": "Work out your daily distance, add a margin and compare it with the listed range, which falls with a load. A battery that covers your shift with room to spare is better than one you drain daily. A spare pack can extend a shift."
+      },
+      {
+        "q": "Do I need a licence or registration for a delivery e-bike?",
+        "a": "Not for a compliant bike. A pedal-assist e-bike with a motor up to 250 W that cuts out at 25 km/h is treated as a bicycle. A more powerful one is a motor vehicle, so check your platform rules and the NRMA summary."
+      },
+      {
+        "q": "Can I carry a delivery bag on any e-bike?",
+        "a": "Not always. Check the rack rating and the bike payload, and strap the bag down. Bikes with a fitted rack, like the Cube Touring Hybrid ONE 600, are easier to start with. Do not hang bags from the handlebars."
+      },
+      {
+        "q": "Is a cargo bike better than a commuter bike for delivery?",
+        "a": "It depends on the load. A cargo bike or a trike suits boxes and groceries, while a commuter e-bike with a rack suits food bags and small parcels. Choose by load and the space you ride in."
+      },
+      {
+        "q": "How do I stop my e-bike being stolen between jobs?",
+        "a": "Lock the bike every stop, ideally through the frame to a fixed object. Take the battery with you, keep a serial number record and park in a busy, well-lit place. A second lock raises the effort for a thief."
+      }
+    ],
+    "productSlug": "pedal-nomad-cargo-electric-cargo-bike-blue-metal-grey",
+    "sources": [
+      {
+        "label": "NRMA: rules for e-scooters and e-bikes",
+        "url": "https://www.mynrma.com.au/open-road/advice-and-how-to/road-safety/rules-for-e-scooters-and-e-bikes"
+      },
+      {
+        "label": "Delivery bicycle (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Delivery_bicycle"
+      }
+    ],
+    "related": [
+      {
+        "label": "Electric Bike With Child Seat Australia: What Is Safe?",
+        "href": "/blog/electric-bike-with-child-seat-australia"
+      },
+      {
+        "label": "Commuter Electric Bike: Save on Fuel, Parking and Trains",
+        "href": "/blog/commuter-electric-bike-guide"
+      },
+      {
+        "label": "E Bike Battery Guide: Capacity, Charging and Lifespan",
+        "href": "/blog/e-bike-battery-guide-capacity-charging"
+      }
+    ],
+    "isoDate": "2026-12-10"
+  },
+  {
+    "id": "guide-75",
+    "slug": "do-ebikes-need-number-plates-australia",
+    "title": "Ebike Plate: Do Australian E-Bikes Need a Number Plate?",
+    "seoTitle": "Ebike Plate: Do Australian E-Bikes Need a Plate?",
+    "excerpt": "Wondering about an ebike plate? A compliant pedal-assist e-bike needs no number plate in Australia. See what makes it a bicycle and when rules change.",
+    "content": "Most riders who search for an ebike plate want to know one thing: does my e-bike need a number plate or registration? For a compliant pedal-assist e-bike in Australia, the answer is generally no, because the law treats it as a bicycle. A faster or more powerful bike is different, and it can be treated as a motor vehicle. This guide explains what makes an e-bike a bicycle in law, when that changes, why the rules look different from state to state, how number plates relate to car bike racks and how to check your own bike. Rules change, so the official transport sites are always the final word.\n\n![ebike plate: Yakima LightMate ANZ Rear Light and Number Plate Holder](/images/products/yakima-lightmate-anz-rear-light-and-number-plate-holder.webp#800x600)\n\n## Short answer: compliant e-bikes need no plate\n\nA compliant pedal-assist e-bike does not need registration, a licence or a number plate in Australia. It is treated as a bicycle. That is the general position described by the NRMA, and state transport agencies say the same for e-bikes that meet the legal limits. If you search for an ebike number plate or an ebike front plate, you are most likely looking at a bike that falls outside those limits, a custom decal or a plate sold for another purpose.\n\nThe rest of this guide explains the limits. Our [e bikes australia](/ebikes) range lists e-bikes with 250 W motors that cut out at 25 km/h, and our [electric commuter bikes](/ebikes/electric-commuter-bikes) bikes are good examples of everyday compliant bikes. Our [e-bike accessories](/e-bike-accessories) range lists the accessories that matter for riding legally, such as lights and bells, which are a separate requirement from any plate.\n\n## What makes an e-bike a bicycle in law\n\nThe key limits are power and assist. The NRMA says a pedelec or EPAC has a continuous motor output of up to 250 W and the motor must cut out at 25 km/h. A throttle-assist e-bike is capped at 200 W. Some states also require the bike to be an EN 15194 pedelec. These details are set by state and territory rules, so check your own.\n\nPedal assist means the motor helps only while you pedal. A throttle that powers the bike without pedalling is treated differently in some states, so check the rules for yours. The two bikes in our table list 250 W motors and a 25 km/h limit, but ask us to confirm details before you buy.\n\n## When an e-bike becomes a motor vehicle\n\nAn e-bike that goes beyond the limits, with a motor above 250 W or assist above 25 km/h, is no longer treated as a bicycle. The NRMA says it is then a motor vehicle, requiring registration, insurance and a rider licence. In that case a number plate applies, and you must register and insure the vehicle. Riding it unregistered on public roads can lead to fines.\n\nThis is why modifying a bike matters. Removing a speed limit or fitting a larger motor can change its legal status. Our guide to e-bike mods explains what is legal. For a general summary of how different countries treat e-bikes, see [Electric bicycle laws (Wikipedia)](https://en.wikipedia.org/wiki/Electric_bicycle_laws).\n\n## Why states and riders see different rules\n\nAustralian rules for e-bikes sit with the states and territories, and they differ in details such as age limits, where you may ride and what counts as compliant. Some of those rules have been changing, and sources do not always agree. For example, retailer pages give different accounts of transition arrangements in one state, so we do not state them here.\n\nThe practical advice is to check the official transport site for your state before you buy or ride. The NRMA page in [NRMA: rules for e-scooters and e-bikes](https://www.mynrma.com.au/open-road/advice-and-how-to/road-safety/rules-for-e-scooters-and-e-bikes) is a good summary, but it is not a substitute for the state agency. If a rule matters to you, such as a young rider or a bike over 250 W, ask the agency directly.\n\n## Plate holders and car bike racks\n\nNot every ebike plate query is about the e-bike itself. Some riders want a plate holder for the car that carries their bike. A bike rack on the back of a car can cover the car number plate and rear lights, and a number plate and light holder is the common fix. We list the Yakima LightMate ANZ rear light and number plate holder at $134, and ask us to confirm it suits your rack and car.\n\nIt ships as a small parcel for $12.95. Our [towbar bike racks](/bike-racks) page lists the racks we stock, and our racks guide explains how to choose. The rack rating, the tow bar and the plate are three separate checks, so do not treat a light and plate holder as a substitute for checking the rack limits. Rules about plates on cars with racks differ between states, so check yours before you travel.\n\n## How to check your own e-bike\n\nTo check your own e-bike, look at the label or the manual for the motor power and the cut-out speed. A 250 W motor that stops assisting at 25 km/h and needs you to pedal is the standard design. Ask the seller to confirm that the bike meets the Australian rules, and keep the paperwork.\n\nIf a bike says it has a higher power or a derestrict mode, treat it with caution, because using it on a public road could make it a motor vehicle. Wear a certified helmet; our [electric bike helmet](/e-bike-helmets) range lists helmets. When in doubt, ask us and check with your state transport agency.\n\n| Model | Brand | Price (AUD) |\n| [Yakima LightMate ANZ Rear Light and Number Plate Holder](/product/yakima-lightmate-anz-rear-light-and-number-plate-holder) | Yakima | $134 |\n| [Cube Touring Hybrid ONE 600 Electric Hybrid Bike](/product/cube-touring-hybrid-one-600) | Cube | $3,299 |\n| [Pedal Derby Electric Folding Bike](/product/pedal-derby-electric-folding-bike) | Pedal | $1,899 |\n\nPrices are the current listed prices at the time of writing and can change. Check each product page for the latest price and stock.\n\n## Buying a compliant e-bike\n\nIf you want a bike that needs no plate, choose a compliant pedal-assist e-bike. The Cube Touring Hybrid ONE 600 is $3,299 with a Bosch Performance Line drive rated at 250 W, and the Pedal Derby folding e-bike is $1,899 with a 250 W rear hub motor. Our shop listings do not carry full spec sheets for every bike, so ask us to confirm details and stock before you order.\n\nThe table shows current prices at the time of writing, along with the plate holder. Bikes ship for $75, and orders over $500 ship free. There is no minimum order.\n\nThe short answer on an ebike plate is that a compliant pedal-assist e-bike needs none, and a more powerful bike is treated as a motor vehicle. Check the motor power and cut-out speed, check your state rules and ask us to confirm details. If you carry bikes on a car, start with the [Yakima LightMate ANZ Rear Light and Number Plate Holder](/product/yakima-lightmate-anz-rear-light-and-number-plate-holder) for your car plate, then compare it with the bikes in the table above.",
+    "category": "Buying Guides",
+    "readTime": "8 min read",
+    "date": "December 2026",
+    "author": "e bikes for sale team",
+    "image": "/images/blog/blog-ebike-plate.webp",
+    "altText": "Ebike plate question: Yakima LightMate rear light and number plate holder",
+    "tags": [
+      "ebike plate",
+      "ebike number plate",
+      "ebike front plate"
+    ],
+    "faqs": [
+      {
+        "q": "Do I need to register my e-bike in Australia?",
+        "a": "Generally no. A pedal-assist e-bike with a motor up to 250 W that cuts out at 25 km/h is treated as a bicycle, so it needs no registration. A more powerful bike is a motor vehicle that does need registration."
+      },
+      {
+        "q": "Does an e-bike need a front plate?",
+        "a": "No, not for a compliant e-bike. A front plate applies only to a registered motor vehicle. Custom plates and decals are accessories and are not a legal requirement for a bicycle."
+      },
+      {
+        "q": "What happens if my e-bike is too powerful?",
+        "a": "It can be treated as a motor vehicle. The NRMA says it then needs registration, insurance and a rider licence. Riding it unregistered on public roads can lead to fines, so check before you modify a bike."
+      },
+      {
+        "q": "Does my car need a plate holder for a bike rack?",
+        "a": "A bike rack can cover your car number plate and rear lights. A plate and light holder is the usual fix, and we list one. Ask us to confirm it suits your rack and check your state rules."
+      },
+      {
+        "q": "Where do I check the rules for my state?",
+        "a": "Check your state or territory transport agency website, because rules differ and change. The NRMA summary is a good start. Ask the seller to confirm that the bike meets Australian rules."
+      }
+    ],
+    "productSlug": "yakima-lightmate-anz-rear-light-and-number-plate-holder",
+    "sources": [
+      {
+        "label": "NRMA: rules for e-scooters and e-bikes",
+        "url": "https://www.mynrma.com.au/open-road/advice-and-how-to/road-safety/rules-for-e-scooters-and-e-bikes"
+      },
+      {
+        "label": "Electric bicycle laws (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Electric_bicycle_laws"
+      }
+    ],
+    "related": [
+      {
+        "label": "Fast E Bicycle Guide: How Fast Is Legal and What Is Worth Buying",
+        "href": "/blog/fast-e-bicycle-guide-australia"
+      },
+      {
+        "label": "Electric Bicycle 500 Watt: Is It Legal in Australia?",
+        "href": "/blog/electric-bicycle-500-watt-legal-guide"
+      },
+      {
+        "label": "Ebike Mods: What Is Legal, What Is Safe and What Voids Warranty",
+        "href": "/blog/ebike-mods-legal-guide"
+      }
+    ],
+    "isoDate": "2026-12-10"
   }
 ];

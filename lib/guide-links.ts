@@ -39,6 +39,11 @@ const GUIDE = {
   charger: { label: 'Charger for e bike: matching voltage, connector and battery', href: '/blog/e-bike-charger-buying-guide-australia' },
   mens: { label: "Men's electric bicycle: frame, motor and size guide", href: '/blog/mens-electric-bikes-guide-australia' },
   black: { label: 'Black e bikes: finishes, visibility and models', href: '/blog/black-electric-bikes-australia' },
+  carRack: { label: 'Bike rack for car: tow ball, hitch or roof rack guide', href: '/blog/bike-rack-for-car-guide-australia' },
+  phoneHolder: { label: 'Bike phone holder: how to choose one that stays put', href: '/blog/bike-phone-holder-guide-australia' },
+  kickstand: { label: 'Bike kickstand: rear-mount fit, weight and wheel size', href: '/blog/bike-kickstand-guide-australia' },
+  delivery: { label: 'Ebike for delivery: what matters for courier work', href: '/blog/ebike-for-delivery-australia' },
+  plate: { label: 'Ebike plate: do Australian e-bikes need a number plate?', href: '/blog/do-ebikes-need-number-plates-australia' },
   inch20: { label: '20 electric bicycle: what 20-inch wheels mean', href: '/blog/20-inch-electric-bike-guide' },
 } satisfies Record<string, GuideLink>;
 
@@ -86,13 +91,17 @@ const PATH_GUIDES_2: Record<string, GuideLink[]> = {
 
 // Accessory guides (blog batch 4, December 2026): inbound links from the accessory, commuter, cargo and cruiser pages
 const PATH_GUIDES_4: Record<string, GuideLink[]> = {
-  '/e-bike-accessories': [GUIDE.panniers, GUIDE.ortlieb, GUIDE.rearBasket, GUIDE.frontBasket, GUIDE.rearLight, GUIDE.locks, GUIDE.charger],
-  '/ebikes/electric-commuter-bikes': [GUIDE.panniers, GUIDE.rearLight, GUIDE.mens, GUIDE.locks],
-  '/ebikes/electric-cargo-bikes': [GUIDE.rearBasket],
+  '/e-bike-accessories': [GUIDE.panniers, GUIDE.ortlieb, GUIDE.rearBasket, GUIDE.frontBasket, GUIDE.rearLight, GUIDE.locks, GUIDE.charger, GUIDE.phoneHolder, GUIDE.kickstand, GUIDE.carRack],
+  '/ebikes/electric-commuter-bikes': [GUIDE.panniers, GUIDE.rearLight, GUIDE.mens, GUIDE.locks, GUIDE.delivery, GUIDE.plate, GUIDE.phoneHolder],
+  '/ebikes/electric-cargo-bikes': [GUIDE.rearBasket, GUIDE.delivery, GUIDE.kickstand],
+  '/bike-racks': [GUIDE.carRack, GUIDE.plate],
+  '/ebikes/electric-mountain-bike': [GUIDE.phoneHolder],
+  '/ebikes/kids-electric-bikes': [GUIDE.kickstand],
+  '/ebikes': [GUIDE.plate, GUIDE.delivery],
   '/ebikes/electric-cruiser-bikes': [GUIDE.frontBasket, GUIDE.black],
   '/e-bike-helmets': [GUIDE.rearLight, GUIDE.locks],
-  '/electric-bike-batteries': [GUIDE.charger],
-  '/e-bike-parts': [GUIDE.charger],
+  '/electric-bike-batteries': [GUIDE.charger, GUIDE.delivery],
+  '/e-bike-parts': [GUIDE.charger, GUIDE.kickstand],
   '/ebikes/folding-e-bike': [GUIDE.inch20],
   '/ebikes/fat-tyre-electric-bicycle': [GUIDE.inch20, GUIDE.black],
   '/electric-hybrid-bikes': [GUIDE.mens],
