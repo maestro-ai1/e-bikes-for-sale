@@ -444,7 +444,7 @@ export default function ProductLandingPage({ initialProduct }: ProductLandingPag
                 </span>
                 <span className="flex items-center gap-1">
                   <RotateCcw className="w-3.5 h-3.5 text-emerald-600" />
-                  30-Day Returns
+                  14-Day Returns
                 </span>
               </div>
             </div>

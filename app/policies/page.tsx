@@ -9,7 +9,7 @@ import Footer from '@/components/Footer';
 
 export const metadata: Metadata = {
   title: 'Shipping, Warranty & Payment Policies | e bikes for sale',
-  description: 'Official Australian store policies: 2-5 day insured dispatch, 2-Year warranty, 30-day returns, and 10% discount on Bitcoin & USDT payments.',
+  description: 'Official Australian store policies: 2-5 day insured dispatch, 2-Year warranty, 14-day returns, and 10% discount on Bitcoin & USDT payments.',
   alternates: {
     canonical: 'https://ebikesforsale.com.au/policies',
   },
