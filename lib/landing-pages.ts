@@ -172,11 +172,11 @@ export const LANDING_NODES: LandingNode[] = [
     navLabel: "Kids Bike Helmets",
     title: "Kids Bike Helmets Australia | Helmet Youth Bike Guide",
     description:
-      "Choose a certified kids bike helmet in Australia: AS/NZS 2063 safety, how to size a helmet youth bike riders can trust, fit checks and our youth helmet range.",
+      "Kids helmet guide for Australia: AS/NZS 2063 safety, how to size a helmet youth bike riders can trust, fit checks and our certified kids bike helmet range.",
     h1: "Kids Bike Helmets: Helmet Youth Bike Riders Can Trust",
     intro: [
       "A helmet youth bike riders actually wear is one that fits properly and carries the Australian standard. In Australia, bicycle helmets must meet AS/NZS 2063, and a certified helmet is required when riding.",
-      "This page explains how to size a childs cycling helmet, how to check the fit, and shows the youth helmet in our range.",
+      "Whether you call it a kids helmet or a childs cycling helmet, this page explains how to size one, how to check the fit, and shows the youth helmets in our range.",
     ],
     bridge: {
       heading: "Childrens cycle helmet or full face childs helmet?",
@@ -197,7 +197,7 @@ export const LANDING_NODES: LandingNode[] = [
     ],
     faqs: [
       { q: "Do kids need a helmet on a bike in Australia?", a: "Yes. Wearing an approved, properly fitted bicycle helmet is a legal requirement when cycling in Australia." },
-      { q: "What standard should a kids bike helmet meet?", a: "Look for AS/NZS 2063 certification. Our youth helmet in this range is certified to that standard." },
+      { q: "What standard should a kids bike helmet meet?", a: "Look for AS/NZS 2063 certification on the label and check the product page for each helmet's listed standard before you buy." },
       { q: "How tight should a childs cycling helmet be?", a: "Snug but comfortable: it should not rock side to side or slide back, and the chin strap should allow one finger underneath." },
       { q: "Can my child use a helmet for an electric scooter or e-bike?", a: "Check the helmet's rating and your state rules. Many riders use a certified bicycle helmet, but faster e-bikes may call for a helmet rated for higher speeds." },
       { q: "Are full face childrens helmets safer?", a: "They protect more of the face and are popular for mountain biking, but only if the helmet meets the right standard and fits well." },
